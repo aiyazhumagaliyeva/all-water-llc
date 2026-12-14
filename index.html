@@ -1,538 +1,479 @@
-<title>All Water LLC Catalogue</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACgAAAAoCAYAAACM/rhtAAAMSmlDQ1BJQ0MgUHJvZmlsZQAASImVVwdYU8kWnltSIQQIREBK6E0QkRJASggtgPQiiEpIAoQSY0JQsaOLCq5dRLCiqyCKHRCxYV9ZFLtrWSyoKOtiwa68CQF02Ve+d75v7v3vP2f+OefcuWUAoLfzpdIcVBOAXEmeLCbYnzUuKZlFeg4oAAMIcAZqfIFcyomKCgfQBs5/t3c3oCe0qw5KrX/2/1fTEorkAgCQKIjThHJBLsQHAcCbBFJZHgBEKeTNp+ZJlXg1xDoyGCDEVUqcocJNSpymwpf7fOJiuBA/BoCszufLMgDQ6IY8K1+QAXXoMFvgJBGKJRD7QeyTmztZCPFciG2gD5yTrtRnp/2gk/E3zbRBTT4/YxCrcukzcoBYLs3hT/8/y/G/LTdHMTCHNWzqmbKQGGXOsG6PsyeHKbE6xB8kaRGREGsDgOJiYZ+/EjMzFSHxKn/URiDnwpoBJsRj5DmxvH4+RsgPCIPYEOJ0SU5EeL9PYbo4SOkD64eWifN4cRDrQVwlkgfG9vuckE2OGZj3RrqMy+nnn/FlfTEo9b8psuM5Kn1MO1PE69fHHAsy4xIhpkIckC9OiIBYA+IIeXZsWL9PSkEmN2LAR6aIUeZiAbFMJAn2V+ljpemyoJh+/5258oHcsROZYl5EP76SlxkXoqoV9ljA74sf5oJ1iySc+AEdkXxc+EAuQlFAoCp3nCySxMeqeFxPmucfoxqL20lzovr9cX9RTrCSN4M4Tp4fOzA2Pw8uTpU+XiTNi4pTxYmXZ/FDo1Tx4HtBOOCCAMACCtjSwGSQBcStXfVd8ErVEwT4QAYygAg49DMDIxL7eiTwGAsKwJ8QiYB8cJx/X68I5EP+6xBWyYkHOdXRAaT39ylVssETiHNBGMiB14o+JclgBAngMWTE/4iID5sA5pADm7L/3/MD7HeGA5nwfkYxMCOLPuBJDCQGEEOIQURb3AD3wb3wcHj0g80ZZ+MeA3l89yc8IbQRHhKuE9oJtyeJC2VDohwL2qF+UH990n6sD24FNV1xf9wbqkNlnIkbAAfcBc7DwX3hzK6Q5fbHrawKa4j23zL44Q71+1GcKChlGMWPYjN0pIadhuugirLWP9ZHFWvaYL25gz1D5+f+UH0hPIcN9cQWYQewc9hJ7ALWhNUDFnYca8BasKNKPLjiHvetuIHZYvriyYY6Q9fM9zurrKTcqcap0+mLqi9PNC1P+TByJ0uny8QZmXksDvxiiFg8icBxBMvZydkNAOX3R/V6exPd911BmC3fufl/AOB9vLe398h3LvQ4APvc4Svh8HfOhg0/LWoAnD8sUMjyVRyuPBDgm4MOnz59YAzMgQ3Mxxm4AS/gBwJBKIgEcSAJTITRZ8J1LgNTwUwwDxSBErAcrAHlYBPYCqrAbrAf1IMmcBKcBRfBZXAd3IGrpwO8AN3gHfiMIAgJoSEMRB8xQSwRe8QZYSM+SCASjsQgSUgqkoFIEAUyE5mPlCArkXJkC1KN7EMOIyeRC0gbcht5gHQir5FPKIaqozqoEWqFjkTZKAcNQ+PQCWgGOgUtQBegS9EytBLdhdahJ9GL6HW0HX2B9mAAU8OYmCnmgLExLhaJJWPpmAybjRVjpVglVos1wvt8FWvHurCPOBFn4CzcAa7gEDweF+BT8Nn4Erwcr8Lr8NP4VfwB3o1/I9AIhgR7gieBRxhHyCBMJRQRSgnbCYcIZ+Cz1EF4RyQSmURrojt8FpOIWcQZxCXEDcQ9xBPENuIjYg+JRNIn2ZO8SZEkPimPVERaR9pFOk66QuogfSCrkU3IzuQgcjJZQi4kl5J3ko+Rr5Cfkj9TNCmWFE9KJEVImU5ZRtlGaaRconRQPlO1qNZUb2ocNYs6j1pGraWeod6lvlFTUzNT81CLVhOrzVUrU9urdl7tgdpHdW11O3Wueoq6Qn2p+g71E+q31d/QaDQrmh8tmZZHW0qrpp2i3ad90GBoOGrwNIQaczQqNOo0rmi8pFPolnQOfSK9gF5KP0C/RO/SpGhaaXI1+ZqzNSs0D2ve1OzRYmiN0orUytVaorVT64LWM22StpV2oLZQe4H2Vu1T2o8YGMOcwWUIGPMZ2xhnGB06RB1rHZ5Olk6Jzm6dVp1uXW1dF90E3Wm6FbpHdduZGNOKyWPmMJcx9zNvMD8NMxrGGSYatnhY7bArw97rDdfz0xPpFevt0buu90mfpR+on62/Qr9e/54BbmBnEG0w1WCjwRmDruE6w72GC4YXD98//HdD1NDOMMZwhuFWwxbDHiNjo2AjqdE6o1NGXcZMYz/jLOPVxseMO00YJj4mYpPVJsdNnrN0WRxWDquMdZrVbWpoGmKqMN1i2mr62czaLN6s0GyP2T1zqjnbPN18tXmzebeFicVYi5kWNRa/W1Is2ZaZlmstz1m+t7K2SrRaaFVv9cxaz5pnXWBdY33XhmbjazPFptLmmi3Rlm2bbbvB9rIdaudql2lXYXfJHrV3sxfbb7BvG0EY4TFCMqJyxE0HdQeOQ75DjcMDR6ZjuGOhY73jy5EWI5NHrhh5buQ3J1enHKdtTndGaY8KHVU4qnHUa2c7Z4FzhfO10bTRQaPnjG4Y/crF3kXkstHllivDdazrQtdm169u7m4yt1q3TncL91T39e432TrsKPYS9nkPgoe/xxyPJo+Pnm6eeZ77Pf/ycvDK9trp9WyM9RjRmG1jHnmbefO9t3i3+7B8Un02+7T7mvryfSt9H/qZ+wn9tvs95dhysji7OC/9nfxl/of833M9ubO4JwKwgOCA4oDWQO3A+MDywPtBZkEZQTVB3cGuwTOCT4QQQsJCVoTc5BnxBLxqXneoe+is0NNh6mGxYeVhD8PtwmXhjWPRsaFjV429G2EZIYmojwSRvMhVkfeirKOmRB2JJkZHRVdEP4kZFTMz5lwsI3ZS7M7Yd3H+ccvi7sTbxCvimxPoCSkJ1QnvEwMSVya2jxs5bta4i0kGSeKkhmRSckLy9uSe8YHj14zvSHFNKUq5McF6wrQJFyYaTMyZeHQSfRJ/0oFUQmpi6s7UL/xIfiW/J42Xtj6tW8AVrBW8EPoJVws7Rd6ilaKn6d7pK9OfZXhnrMrozPTNLM3sEnPF5eJXWSFZm7LeZ0dm78juzUnM2ZNLzk3NPSzRlmRLTk82njxtcpvUXlokbZ/iOWXNlG5ZmGy7HJFPkDfk6cAf/RaFjeInxYN8n/yK/A9TE6YemKY1TTKtZbrd9MXTnxYEFfwyA58hmNE803TmvJkPZnFmbZmNzE6b3TzHfM6COR1zg+dWzaPOy573W6FT4crCt/MT5zcuMFowd8Gjn4J/qinSKJIV3VzotXDTInyReFHr4tGL1y3+Viws/rXEqaS05MsSwZJffx71c9nPvUvTl7Yuc1u2cTlxuWT5jRW+K6pWaq0sWPlo1dhVdatZq4tXv10zac2FUpfSTWupaxVr28vCyxrWWaxbvu5LeWb59Qr/ij3rDdcvXv9+g3DDlY1+G2s3GW0q2fRps3jzrS3BW+oqrSpLtxK35m99si1h27lf2L9UbzfYXrL96w7JjvaqmKrT1e7V1TsNdy6rQWsUNZ27UnZd3h2wu6HWoXbLHuaekr1gr2Lv832p+27sD9vffIB9oPag5cH1hxiHiuuQuul13fWZ9e0NSQ1th0MPNzd6NR464nhkR5NpU8VR3aPLjlGPLTjWe7zgeM8J6YmukxknHzVPar5zatypa6ejT7eeCTtz/mzQ2VPnOOeOn/c+33TB88LhX9m/1l90u1jX4tpy6DfX3w61urXWXXK/1HDZ43Jj25i2Y1d8r5y8GnD17DXetYvXI6633Yi/cetmys32W8Jbz27n3H71e/7vn+/MvUu4W3xP817pfcP7lX/Y/rGn3a396IOABy0PYx/eeSR49OKx/PGXjgVPaE9Kn5o8rX7m/KypM6jz8vPxzzteSF987ir6U+vP9S9tXh78y++vlu5x3R2vZK96Xy95o/9mx1uXt809UT333+W++/y++IP+h6qP7I/nPiV+evp56hfSl7Kvtl8bv4V9u9ub29sr5cv4fb8CGFBubdIBeL0DAFoSAAy4b6SOV+0P+wxR7Wn7EPhPWLWH7DP451IL/+mju+DfzU0A9m4DwArq01MAiKIBEOcB0NGjB9vAXq5v36k0ItwbbI74mpabBv6NqfakP8Q99AyUqi5g6PlfURyC/qh/V00AAAAEY0lDUAwNAAFuA+PvAAAAimVYSWZNTQAqAAAACAAEARoABQAAAAEAAAA+ARsABQAAAAEAAABGASgAAwAAAAEAAgAAh2kABAAAAAEAAABOAAAAAAAAAJAAAAABAAAAkAAAAAEAA5KGAAcAAAASAAAAeKACAAQAAAABAAAAKKADAAQAAAABAAAAKAAAAABBU0NJSQAAAFNjcmVlbnNob3SKg76fAAAACXBIWXMAABYlAAAWJQFJUiTwAAAB1GlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNi4wLjAiPgogICA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPgogICAgICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgICAgICAgICB4bWxuczpleGlmPSJodHRwOi8vbnMuYWRvYmUuY29tL2V4aWYvMS4wLyI+CiAgICAgICAgIDxleGlmOlBpeGVsWURpbWVuc2lvbj40MDwvZXhpZjpQaXhlbFlEaW1lbnNpb24+CiAgICAgICAgIDxleGlmOlBpeGVsWERpbWVuc2lvbj40MDwvZXhpZjpQaXhlbFhEaW1lbnNpb24+CiAgICAgICAgIDxleGlmOlVzZXJDb21tZW50PlNjcmVlbnNob3Q8L2V4aWY6VXNlckNvbW1lbnQ+CiAgICAgIDwvcmRmOkRlc2NyaXB0aW9uPgogICA8L3JkZjpSREY+CjwveDp4bXBtZXRhPgrbKK3pAAAAHGlET1QAAAACAAAAAAAAABQAAAAoAAAAFAAAABQAAAHeQ2jlCgAAAapJREFUWAnsVVuSxCAINPe/5vzN1txAs90NGEOcV+1WvpKaCQoCbYNmedxv61rWwp+/ygrN9sBKM1dJD9no4XPXhz0kY8V4lAym+eDfXNdqLa3VUmuT5Hx5/NzoITwujkAZICXcJXoBGG6lrU0xDSg3i7k23ZSac9qqAAa4VirALmKwIwugJi2KuOiBemCmBDBaBUAJnR3Fw3gAHiwyUIwl4S/ZCMzABVDKCYMBDqkduMl9wmkiB6yECUhf74D6fFgXwFja6mDfMAiCFNDACmgEHBKxh3JC80tsjeuSP2NvPcheBJtzBg2U3gxoA4YDhu2fAYU96+F2Zg8OTCUGDsBoP70H3zE46UEC37XAsDGrCLsjneJDD7IOqqZecDDp9WUO6Uy/Z4bGsfQx/lsPxlUzPcVqOm89B0oQvvMOIIBRP5QyA+bGr3vwo9I6k9+UNqoR8roHxXT0psuTe1DH2U4tSwoQPBS7aySAecmfHi5f1+3/8i2OoJD5tCrRdQ+CGHtsoBJSQea8pHHiOoOplF3vbMN83YMghYyCwxdfjGc9OGV81sPQze7BXwAAAP//rwBEOgAAAbBJREFU7VVbjsMgDEzuf83+7ao3wKxn/IgDNNJKUb/CqnUxxh4PA7u/f15dx2bD7DGHt29Yho9+tzrLuVhAxth+W499YTXI4ob9WJfWNpG2NVrhfH//vrCD+NwQFKGFQy3/YP2ThcJXCkYMrLo36eKNWqmOOZsWlsYcsQlMQUqTrandrxm0AgbOWExgBdBHBoU7WTxA5/6hsS7KGD8HgwC8YFBB+SAD6B1MOKDLQgpoFXdqoDRmuZB/YFCBNQdrDJJvoDJwAQweK4gkdrycF2YmRmpcsFRsxhegaAD5Dw2CTRzzkkEDxW/dxIEEnjCBelL6LwCj5y9qsIhbkXc/UgJQIAEedmQ61pLB2iB+36LBC6aCSQKL4sUmsHK0ATps3uJJg5rIhlljwF1MeLCzKnS6BA7qP0BnDeI9fN5B6IoHf9ZmOXYebVy+WzRYkudRhw+F/NKEpigVXT9JYNIg5PO8g8dRjswqYc87SJHz2SiiH5kihwsNhh4zftKg7nQdP+9g3NpgxOZf1aAqvj4r+hvz0zPi66MkAnTuH/Lc8784kqpdFlpocGpg0iBSfX4H/wDloYBZ+JUUBQAAAABJRU5ErkJggg==">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All Water LLC — Water Delivery</title>
+<meta name="claude:search" content="A satirical bottled-water delivery website for All Water LLC, a critical design project. It copies the layout of a mass-market water delivery retailer: brand row, product tiles, a 'what's right for me' quiz, delivery frequency in the cart. Every product is the same water with a different label, targeted at a different customer, at a very different price.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
 <style>
-/* Layout: Figma frame logic. Grey wall, nav on top, catalogue centred.
-   Every page is built from one grid in Figma units: spread 1050 × 754, pages 521 wide, spine 521–529,
-   left page content x 32–494, right page content x 551–1019, folio at y 704. */
-:root {
-  --wall: #dcdcd9;
-  --ink: #000000;
-  --muted: #5d5d5a;
-  --paper: #faf9f5;
-  --serif: Georgia, "Times New Roman", serif;
-  --sans: "Inter", "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
-}
-[hidden] { display: none !important; }
-html, body { height: 100%; }
-body {
-  background: var(--wall);
-  color: var(--ink);
-  font-family: var(--sans);
-  margin: 0;
-  overflow: hidden;
-  padding-left: max(16px, env(safe-area-inset-left, 0px));
-  padding-right: max(16px, env(safe-area-inset-right, 0px));
-  padding-block: 0;
-  display: flex;
-  flex-direction: column;
-}
-.nav { display: flex; justify-content: space-between; align-items: center; padding-top: 17px; height: 35px; box-sizing: border-box; flex: none; }
-.nav button { font: 400 15px/18px var(--sans); color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; display: inline-flex; align-items: center; gap: 10px; }
-.nav button:hover { opacity: .55; }
-button:focus-visible { outline: 1px solid var(--ink); outline-offset: 4px; }
-.stage { flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; }
-.foot { flex: none; font: 400 9px/10px var(--sans); padding: 0 0 20px 3px; }
-
-/* Book (all inner units are Figma px; the whole book is scaled with zoom) */
-.book { position: relative; width: 1050px; height: 744px; perspective: 4200px; transition: transform .6s cubic-bezier(.4,0,.2,1); }
-.clip { position: absolute; top: 0; overflow: hidden; }
-.clip > .sp, .face > .sp { position: absolute; top: 0; }
-.shadow { box-shadow: 0 12px 22px rgba(41,36,26,.18); }
-.hit { position: absolute; top: 0; height: 100%; cursor: pointer; z-index: 20; }
-.leaf { position: absolute; top: 0; left: 525px; height: 744px; transform-style: preserve-3d; transform-origin: 0 50%; z-index: 10; will-change: transform; }
-.face { position: absolute; top: 0; height: 744px; overflow: hidden; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-.face.back { transform: rotateY(180deg); }
-.shade { position: absolute; inset: 0; pointer-events: none; opacity: 0; z-index: 5; }
-.face.front .shade { background: linear-gradient(90deg, rgba(40,34,24,.35), rgba(40,34,24,.1) 40%, rgba(40,34,24,0)); }
-.face.back .shade { background: linear-gradient(270deg, rgba(40,34,24,.35), rgba(40,34,24,.1) 40%, rgba(40,34,24,0)); }
-
-/* Spread chrome (from the Figma book) */
-.sp { width: 1050px; height: 754px; }
-.sp.single { width: 528px; }
-.sp > * { position: absolute; }
-.sp img.full { left: 0; top: 0; width: 100%; height: 100%; }
-.sp img.pages { left: 0; top: 0; width: 1050px; height: 744px; }
-.figcap { left: 551px; top: 693px; font: italic 400 10px/12px var(--sans); }
-.wrap { left: 0; top: 0; width: 1050px; height: 754px; background: #c9c4b8; }
-.inside { left: 0; top: 0; width: 1050px; height: 752px; background: #e5e1d7; }
-.blockR { left: 525px; top: 2px; width: 525px; height: 748px; background: #dcd9d0; }
-.blockL { left: 0; top: 2px; width: 525px; height: 748px; background: #dcd9d0; }
-.edge { height: .45px; width: 521px; background: #c8c5bb; opacity: .4; }
-.pageL { left: 0; top: 0; width: 521px; height: 744px; background: linear-gradient(270deg, #9d9586 0%, #b4ac9d 1%, #d8d2c6 3.5%, #ece8df 7.5%, #faf9f5 16%, #faf9f5 100%); }
-.pageR { left: 529px; top: 0; width: 521px; height: 744px; background: linear-gradient(90deg, #9d9586 0%, #b4ac9d 1%, #d8d2c6 3.5%, #ece8df 7.5%, #faf9f5 16%, #faf9f5 100%); }
-.spine { left: 521px; top: 0; width: 8px; height: 744px; background: linear-gradient(90deg, #b8b0a1 0%, #827969 40%, #827969 60%, #b8b0a1 100%); z-index: 3; }
-.ad { left: 0; top: 0; width: 521px; height: 744px; }
-
-/* Shared type */
-.folio { top: 703px; font: 400 10px/12px var(--sans); }
-.folio.l { left: 32px; }
-.folio.r { left: 819px; width: 200px; text-align: right; }
-.h1 { font: 400 50px/1 var(--serif); }
-.rule { height: 1px; background: #000; }
-.body { font: 400 12px/14.5px var(--sans); }
-.body p { margin: 0 0 14.5px; }
-.body p:last-child { margin-bottom: 0; }
-.body b { font-weight: 700; }
-
-/* Product page */
-.p-title { left: 550px; top: 18px; }
-.p-rule { left: 551px; top: 71px; width: 468px; }
-.p-bottle { left: 551px; top: 91px; width: 190px; height: 270px; object-fit: cover; mix-blend-mode: multiply; }
-.p-desc { left: 767px; top: 91px; width: 252px; }
-.p-caprule { left: 551px; top: 381px; width: 468px; }
-.p-cap { left: 551px; top: 385px; width: 468px; display: flex; justify-content: space-between; font: 400 10px/12px var(--sans); }
-.p-labelbox { left: 551px; top: 404px; width: 468px; height: 294px; display: flex; align-items: center; justify-content: center; }
-.p-labelbox img { mix-blend-mode: multiply; }
-
-/* Section opener */
-.op-word { left: 32px; top: 79px; font-family: var(--serif); font-weight: 400; line-height: 1.13; letter-spacing: 9px; white-space: nowrap; z-index: 4; }
-.op-list { left: 32px; bottom: 53px; font: 400 14px/17px var(--sans); }
-
-/* Contents */
-.toc-n { font: 400 40px/28px var(--serif); }
-.toc-t { font: 400 20px/20px var(--serif); white-space: nowrap; }
-.toc-dp { width: 398px; display: flex; justify-content: space-between; align-items: flex-end; }
-.toc-d { font: 400 10px/12px var(--sans); width: 240px; }
-.toc-p { font: 400 10px/12px var(--sans); text-align: right; }
-
-/* Back matter */
-.form-row { display: flex; align-items: center; gap: 10px; font: 400 13px/16px var(--sans); }
-.box { width: 11px; height: 11px; border: 1px solid #000; box-sizing: border-box; flex: none; }
-.big-close { font: 400 50px/1.08 var(--serif); white-space: nowrap; }
-
-/* Gallery */
-.gallery { position: fixed; inset: 0; background: var(--wall); z-index: 50; overflow-y: auto; padding: calc(17px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(40px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
-.gallery .nav { padding-top: 0; margin-bottom: 40px; }
-.grid { display: flex; flex-wrap: wrap; gap: 40px 28px; max-width: 1200px; margin: 0 auto; align-items: flex-end; }
-.thumb { background: none; border: 0; padding: 0; cursor: pointer; display: flex; flex-direction: column; gap: 10px; font: 400 12px/14px var(--sans); color: var(--ink); text-align: left; }
-.thumb .tb { position: relative; overflow: hidden; box-shadow: 0 8px 16px rgba(41,36,26,.18); transition: transform .2s ease; }
-.thumb .tb > .sp { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
-.thumb:hover .tb { transform: translateY(-3px); }
-.thumb span { color: var(--muted); }
-/* Lightbox: click a bottle or label; scroll / pinch to zoom, drag to move, click outside to close */
-.hit.zoom { cursor: zoom-in; }
-.lb { position: fixed; inset: 0; z-index: 80; background: #ecebe7; overflow: hidden; touch-action: none; opacity: 0; transition: opacity .25s ease; }
-.lb.on { opacity: 1; }
-.lb img { position: absolute; left: 50%; top: 50%; max-width: calc(100vw - 80px); max-height: calc(100vh - 110px); transform-origin: 0 0; user-select: none; -webkit-user-drag: none; cursor: grab; }
-.lb img.drag { cursor: grabbing; }
-.lb-close { position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); right: max(16px, env(safe-area-inset-right, 0px)); font: 400 13px/18px var(--sans); background: none; border: 0; cursor: pointer; color: var(--muted); padding: 4px; }
-.lb-hint { position: absolute; bottom: calc(14px + env(safe-area-inset-bottom, 0px)); left: 0; right: 0; text-align: center; font: 400 11px/14px var(--sans); color: var(--muted); pointer-events: none; }
-/* Page arrows, only while the book is open */
-.arrow { position: absolute; top: 352px; width: 36px; height: 50px; background: none; border: 0; padding: 0; cursor: pointer; color: var(--ink); opacity: 0; pointer-events: none; transition: opacity .45s ease; z-index: 30; display: flex; align-items: center; justify-content: center; }
-.arrow.on { opacity: .75; pointer-events: auto; }
-.arrow.on:hover { opacity: 1; }
-.arrow.l { left: -52px; } .arrow.r { right: -52px; }
-body.closed #startBtn svg, body.atend #endBtn svg { display: none; }
-@media (prefers-reduced-motion: reduce) { .book, .thumb .tb, .lb, .arrow { transition: none; } }
+/* VOICE: a polished DTC water store (Boxed Water's layout) that is quietly honest.
+   IDEA: her Figma hero — headline plus an endless shelf of her bottles — then Boxed Water's sections.
+   PICTURE: her bottle cut-outs and wordmarks, revolving; colour blocks taken from her labels.
+   COLOUR+TYPE: white ground, label blues, carton yellow, kids-aisle pink, mint; Helvetica, Georgia logo.
+   LAYOUT: header, hero + bottle marquee, best sellers, brand marquee, image split, compare table, taste tiles, shop, footer. */
+:root{color-scheme:light;--lb:#9fcdec;--sky2:#b0dfff;--ice:#d3e9f8;--royal:#2457c5;--pb:#1a8fdf;--bg:#fff;--tint:#f3f3f1;--ink:#111;--mute:#666;--line:#e4e4e0;--blue:#2457c5;--navy:#14306e;--yellow:#ffdd1f;--pink:#f7cfdc;--sky:#d3e9f8;--mint:#d7ecdf}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:700;text-wrap:balance;letter-spacing:-.01em}
+h2{font-size:clamp(22px,1.75vw,28px);font-weight:400}
+.st{margin-bottom:24px}
+p,li,dd,span{text-wrap:pretty}
+.eb{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin:0 0 12px}
+.lead{font-size:17px;line-height:1.5;max-width:44ch;margin:16px 0 0}
+button,select{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.band{padding:clamp(56px,6vw,96px) max(2.6vw,16px)}.wrap{max-width:1432px;margin:0 auto}
+.lead{font-size:15px!important;line-height:1.5!important;max-width:30em!important}
+.btn{display:inline-block;background:var(--ink);color:#fff;border:1px solid var(--ink);border-radius:0;padding:13px 24px;min-height:44px;font-weight:700;font-size:14px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;white-space:nowrap}
+.btn.line{background:transparent;color:var(--ink)}
+.btn.white{background:#fff;color:var(--ink);border-color:#fff}
+.small{font-size:13px;color:var(--mute)}.price{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sechd{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+</head>
+<body>
 
-<nav class="nav" aria-label="Catalogue">
-  <button id="startBtn" type="button"><svg width="15" height="13" viewBox="0 0 15 13" fill="none" aria-hidden="true"><path d="M6.5 1L1 6.5L6.5 12M1 6.5H14.5" stroke="currentColor" stroke-width="1.2"/></svg>Start</button>
-  <button id="endBtn" type="button">End<svg width="15" height="13" viewBox="0 0 15 13" fill="none" aria-hidden="true"><path d="M8.5 1L14 6.5L8.5 12M14 6.5H0.5" stroke="currentColor" stroke-width="1.2"/></svg></button>
-</nav>
-<main class="stage" id="stage"><div id="zoomer"><div class="book" id="book"></div></div></main>
-<div class="foot">All Water LLC</div>
-<div class="lb" id="lb" hidden role="dialog" aria-label="Image"><img id="lbImg" alt=""><button class="lb-close" id="lbClose" type="button" aria-label="Close">✕</button><div class="lb-hint">Scroll or pinch to zoom · drag to move · click outside to close</div></div>
-<section class="gallery" id="gallery" hidden aria-label="Gallery">
-  <div class="nav">
-    <button id="closeGallery" type="button"><svg width="15" height="13" viewBox="0 0 15 13" fill="none" aria-hidden="true"><path d="M6.5 1L1 6.5L6.5 12M1 6.5H14.5" stroke="currentColor" stroke-width="1.2"/></svg>Back to catalogue</button>
-    <span style="font-size:15px">Gallery</span>
+<style>
+header{position:sticky;top:0;z-index:20;background:#fff}
+.hd{display:flex;align-items:center;gap:28px;padding:18px max(2.6vw,16px);max-width:calc(1432px + 5.2vw);margin:0 auto}
+.logo{font:700 21px/1 Georgia,"Times New Roman",serif;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo span{font-weight:400}
+.hd nav{display:flex;gap:24px}
+.hd nav a,.util button{color:var(--ink);text-decoration:none;font-size:15px;background:none;border:0;padding:0}
+.hd nav a:hover,.util button:hover{text-decoration:underline}
+.util{margin-left:auto;display:flex;gap:24px;align-items:center}
+.util button{min-height:44px}
+header.scrolled{border-bottom:1px solid var(--line)}
+@media(max-width:820px){.hd nav,.util .hide{display:none}}
+</style>
+<header id="hdr"><div class="hd">
+  <a class="logo" href="#top">All Water <span>LLC</span></a>
+  <nav><a href="#shop">Shop</a><a href="#brands">Our Brands</a><a href="#compare">How We Compare</a></nav>
+  <div class="util"><button class="hide" data-quiz>What is right for me?</button><button id="openCart">Cart (<span id="count">0</span>)</button></div>
+</div></header>
+
+<style>
+.hero{padding-top:clamp(20px,2.4vw,36px)!important;padding-bottom:clamp(8px,1vw,16px)!important}
+.hero h1{font-size:clamp(30px,3.3vw,50px);line-height:1.1;letter-spacing:-.02em;max-width:13.5em}
+.hero .sub{font-size:16px;line-height:1.4;max-width:29em;margin:clamp(16px,1.6vw,24px) 0 0;color:#333}
+.mq{overflow:hidden;position:relative}
+.mq .track{display:flex;width:max-content;animation:mq var(--dur,80s) linear infinite}
+.mq:hover .track,.mq:focus-within .track{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(-50%)}}
+.hero{display:flex;flex-direction:column}
+.hero .wrap{width:100%;margin-top:0;margin-bottom:clamp(8px,1.5vh,16px)}
+.bottles{padding-top:16px}
+.bottles .track{align-items:flex-end;gap:14px;padding-left:14px;height:clamp(200px,calc(100vh - 360px),560px);height:clamp(200px,calc(100svh - 360px),560px)}
+@media(max-width:700px){.bottles .track{height:clamp(170px,52vw,260px)}}
+.bottles button{background:none;border:0;padding:0;height:100%;display:flex;align-items:flex-end;flex:none}
+.bottles img{display:block;transition:transform .25s}
+.bottles button:hover img{transform:translateY(-10px)}
+.brandsrow{border-block:1px solid #cfcfcb;margin-inline:max(1.6vw,12px)}
+.brandsrow .track{align-items:center;gap:48px;padding:18px 24px}
+.brandsrow button{border:0;padding:0;height:24px;flex:none;background:var(--c);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;transition:transform .2s}
+.brandsrow button:hover{transform:scale(1.06)}
+@media (prefers-reduced-motion:reduce){.mq{overflow-x:auto}}
+</style>
+<section class="band hero" id="top">
+  <div class="wrap">
+    <h1>Hydration, delivered.<br>Pick who you want to be.</h1>
+    <p class="sub">22 brands, one source, one ingredient. Choose the label that fits your life and we'll bring it to your door.</p>
   </div>
-  <div class="grid" id="grid"></div>
+  <div class="mq bottles" aria-label="All 22 bottles. Hover to stop, click to open."><div class="track" id="mqBottles"></div></div>
 </section>
 
+<style>
+.grid5{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.bs{display:flex;flex-direction:column}
+.bs .im{position:relative;background:var(--lb);border-radius:18px;overflow:hidden;aspect-ratio:268/364;border:0;padding:0;display:block;width:100%}
+.bs .im img{position:absolute;left:0;right:0;bottom:4%;margin:auto;max-width:80%;height:calc(90% * var(--h) / 100);object-fit:contain;transition:transform .25s}
+.bs .im:hover img{transform:translateY(-6px)}
+.badge{position:absolute;z-index:1;top:14px;left:14px;background:var(--royal);color:#fff;font-size:12px;font-weight:700;padding:5px 8px}
+.bs h3{font-size:16px;font-weight:400;margin:12px 0 2px}
+.bs p{margin:0;font-size:14px;color:var(--mute)}
+.bs .pr{margin-top:6px;font-weight:700;color:var(--ink)!important}
+@media(max-width:1000px){.grid5{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:600px){.grid5{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band"><div class="wrap">
+  <h2 class="st">Shop our best sellers</h2>
+  <div class="grid5" id="best"></div>
+</div></section>
+
+<section id="brands" style="padding-block:clamp(16px,2vw,32px)"><div class="mq brandsrow" aria-label="All 22 brands. Hover to stop, click to open."><div class="track" id="mqBrands"></div></div></section>
+
+<style>
+.pill{display:block;width:100%;max-width:320px;background:var(--pb);color:#fff;border:0;border-radius:999px;padding:11px 22px;min-height:44px;font-weight:700;font-size:15px;text-align:center;text-decoration:none;transition:background .2s}
+.pill:hover{background:#1478c0}
+.box{background:var(--tint);padding:clamp(24px,2.4vw,36px)}
+.split .box{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,3.4vw,50px);align-items:center}
+.split ul{list-style:none;padding:0;margin:18px 0 24px;display:grid;gap:8px;font-size:15px}
+.split li{display:flex;align-items:center;gap:8px}
+.split li::before{content:"";flex:none;width:12px;height:12px;border-radius:50%;background:#a3cfee}
+.splitpic{background:var(--lb);height:clamp(300px,28vw,420px);overflow:hidden;display:flex;justify-content:center;align-items:flex-start;gap:4%;padding-top:6%}
+.splitpic img{display:block;width:auto;height:118%;max-width:30%;object-fit:contain;object-position:top}
+@media(max-width:800px){.split .box{grid-template-columns:1fr}}
+</style>
+<section class="band split"><div class="wrap"><div class="box">
+  <div><h2>Better for your image</h2>
+    <p class="lead">For those times when plain water doesn't say enough about you, our labels do the talking. The water stays out&nbsp;of&nbsp;it.</p>
+    <ul><li>100% water, in every bottle</li><li>22 personalities to choose from</li><li>Free delivery on orders over $40</li><li>0 differences inside the bottle</li></ul>
+    <a class="pill" href="#shop" data-tab="all">Shop Now</a></div>
+  <div class="splitpic"><img src="img/cut2/elite.webp" alt="Elite Athlete"><img src="img/cut2/better.webp" alt="Better"><img src="img/cut2/responsible.webp" alt="Responsible" style="height:110%;margin-top:4%"></div>
+</div></div></section>
+
+<style>
+.cmp{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,3.4vw,50px);align-items:start}
+.cmp .pill{margin-top:24px}
+.ct{width:100%;border-collapse:collapse;font-size:15px}
+.ct th,.ct td{padding:13px 12px;border-bottom:1px solid #a8d4f0;text-align:center;font-weight:400}
+.ct td:first-child,.ct th:first-child{text-align:left}
+.ct thead th{vertical-align:bottom;font-size:15px;padding-top:0}
+.ct th+th,.ct td+td{border-left:1px solid #a8d4f0}
+.ct thead img,.ct .ic{display:block;height:56px;width:auto;margin:0 auto 10px}
+.ok,.no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;font-size:16px}
+.ok{background:var(--pb);color:#fff}.no{background:#ececea;color:#444;font-size:13px}
+@media(max-width:800px){.cmp{grid-template-columns:1fr;padding-inline:0}.ct{font-size:14px}.ct thead img,.ct .ic{height:48px}}
+</style>
+<section class="band" id="compare"><div class="wrap cmp">
+  <div><h2>How we compare</h2><p class="lead">Tap water is free almost everywhere, and we know that. Yet almost half of all packaged drinks sold in the US are&nbsp;water.</p><a class="pill" href="#shop" data-tab="all">Shop Now</a></div>
+  <div style="overflow-x:auto"><table class="ct" id="ctable"></table></div>
+</div></section>
+
+<style>
+.cats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.cat{text-decoration:none;color:inherit;display:block}
+.cat .pic{position:relative;aspect-ratio:431/478;border-radius:18px;overflow:hidden;transition:filter .2s}
+.cat:hover .pic{filter:brightness(.97)}
+.cat .pic img{position:absolute;object-fit:contain}
+.cat b{display:block;font-size:16px;font-weight:400;margin-top:12px}
+.cat span{font-size:14px;color:var(--mute)}
+@media(max-width:800px){.cats{grid-template-columns:1fr}}
+</style>
+<section class="band"><div class="wrap">
+  <h2 class="st">You've got taste!</h2>
+  <div class="cats" id="cats"></div>
+</div></section>
+
+<style>
+.bar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 24px}
+.tabs{display:flex;gap:4px 22px;flex-wrap:wrap}
+.tabs button{background:none;border:0;border-bottom:2px solid transparent;padding:8px 0;min-height:40px;font-weight:700;font-size:14px;color:var(--mute)}
+.tabs button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+select{border:1px solid var(--line);border-radius:0;background:#fff;padding:10px 12px;min-height:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:32px 16px}
+.tile{display:flex;flex-direction:column}
+.tile .im{background:var(--tint);border:0;aspect-ratio:4/5;padding:0;width:100%;position:relative;display:block}
+.tile .im img{position:absolute;left:0;right:0;bottom:4%;margin:auto;max-width:82%;height:calc(90% * var(--h) / 100);object-fit:contain;transition:transform .2s}
+.tile .im:hover img{transform:translateY(-6px)}
+.tile .tx{padding:14px 0 0;display:flex;flex-direction:column;gap:4px;flex:1}
+.tile h3{font-size:15px}
+.tile .for{font-size:13px;color:var(--mute);margin:0;min-height:3em}
+.tile .row{margin:10px 0 2px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.tile .row b{font-size:15px}
+.tile .pill{max-width:none;margin-top:auto;padding:8px 16px;min-height:38px;font-size:14px}
+.tile .tx .sp{flex:1;min-height:12px}
+</style>
+<section class="band" id="shop"><div class="wrap">
+  <h2 class="st">Shop all water</h2>
+  <div class="bar"><div class="tabs" id="tabs"></div>
+    <label class="small">Sort <select id="sort"><option value="feat">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option></select></label></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<style>
+#page .crumbs{display:flex;gap:8px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-bottom:24px}
+#page .crumbs a{color:var(--ink)}
+#page .pd{padding:0;gap:56px}
+.pdp{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:start}
+.gal{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px}
+.thumbs{display:grid;gap:8px;align-content:start}
+.thumbs button{width:64px;height:64px;padding:6px;background:var(--lb);border-radius:10px;border:2px solid transparent;display:grid;place-items:center}
+.thumbs button[aria-pressed=true]{border-color:var(--ink)}
+.thumbs button{overflow:hidden}.thumbs img{width:100%;height:100%;object-fit:contain}
+.view{background:var(--lb);border-radius:18px;overflow:hidden;height:clamp(340px,40vw,500px);display:flex;align-items:flex-end;justify-content:center;padding:32px}
+.view img{max-width:100%;object-fit:contain}
+.view.lbl{align-items:center;background:var(--ice);border:0;cursor:zoom-in}
+.view.lbl img{height:auto;max-height:100%;box-shadow:0 1px 4px rgb(0 0 0/.15)}
+.info .eb{font-size:13px;color:var(--mute);margin:0 0 6px}
+.info h1{font-size:clamp(24px,2.2vw,32px);font-weight:400}
+.info .tag{font-size:17px;color:var(--mute);margin:8px 0 18px}
+.info .pr{font-size:22px;font-weight:700;margin:0}
+.info .sz{font-size:14px;color:var(--mute);margin:2px 0 20px}
+.info .buy{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;margin:0}
+.info .buy .btn{width:100%;background:var(--pb);border-color:var(--pb);border-radius:999px;text-transform:none;letter-spacing:0;font-size:16px}
+.info .buy .btn:hover{background:#1478c0}
+.info .qty{border-radius:999px;border-color:#a8d4f0}
+.info .dl{font-size:13px;color:var(--mute);margin:10px 0 24px}
+.rows{border-top:1px solid #a8d4f0}
+.rows div{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid #a8d4f0;font-size:15px}
+.rows dt{color:var(--mute)}.rows dd{margin:0}
+.sec h2{font-size:clamp(20px,1.6vw,24px);font-weight:400;margin-bottom:14px}
+.sec .lblbox{display:grid;place-items:center;background:var(--ice)!important;border:0!important;border-radius:18px;padding:32px}.sec .lblbox img{width:auto;max-width:100%;max-height:480px}
+@media(max-width:760px){.sec .slot{max-width:260px}}
+@media(max-width:820px){.pdp{grid-template-columns:1fr}.gal{grid-template-columns:1fr}.thumbs{grid-template-columns:repeat(2,64px);order:2}}
+.more{border-top:1px solid #a8d4f0;padding-top:28px}
+.more .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+@media(max-width:760px){#page .pd .top{grid-template-columns:1fr}}
+</style>
+<section class="band" id="page" hidden><div class="wrap">
+  <nav class="crumbs" id="crumb"></nav>
+  <div id="pbody"></div>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--ink)}
+.ft{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px}
+.ft h2{font-size:clamp(20px,1.5vw,24px)}
+.nl{display:flex;border:1px solid var(--ink);max-width:420px;margin-top:18px}
+.nl input{flex:1;border:0;padding:10px 14px;font:inherit;font-size:16px;min-height:44px;background:#fff}
+.nl button{border:0;background:none;width:50px;font-size:20px}
+.fl{display:grid;grid-template-columns:repeat(3,max-content);justify-content:end;gap:10px 40px;align-content:start;font-size:14px}
+.fl a{white-space:nowrap}
+.fl a{color:var(--ink);text-decoration:none}.fl a:hover{text-decoration:underline}
+.fb{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-top:44px;padding-top:24px;position:relative}
+.fb::before{content:"";position:absolute;top:0;left:calc(50% - 50vw);width:100vw;border-top:1px solid var(--ink)}
+.fb .logo{font-size:21px}
+@media(max-width:900px){.ft{grid-template-columns:1fr}.fl{justify-content:start;grid-template-columns:repeat(2,max-content)}}
+</style>
+<footer class="band" style="padding-bottom:32px"><div class="wrap">
+  <div class="ft">
+    <div><h2>A personality in your inbox</h2><p class="lead" style="margin-top:10px">We'll send hydration tips, new labels and exclusive offers. The water will stay the same.</p>
+      <form class="nl" id="nl"><input type="email" placeholder="Enter email address" aria-label="Email address" required><button aria-label="Sign up">→</button></form></div>
+    <div class="fl" id="fshop"></div>
+  </div>
+  <div class="fb"><a class="logo" href="#top">All Water <span>LLC</span></a>
+    <p class="small" style="margin:0;text-align:right">New York, NY 10001, USA · Ingredients: water.<br>© 2026 All Water LLC. A critical design project by Aiya Zhumagaliyeva, Parsons School of Design.</p></div>
+</div></footer>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgb(0 0 0/.4);z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(960px,100%);background:#fff;z-index:50;transform:translateX(100%);transition:transform .3s;overflow-y:auto;overscroll-behavior:contain}
+.drawer.on{transform:none}.drawer.narrow{width:min(440px,100%)}
+.dtop{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 24px;background:#fff;border-bottom:1px solid var(--line);z-index:2}
+.x{border:0;background:none;min-height:44px;font-weight:500;color:var(--blue)}
+.pd{padding:24px;display:grid;gap:28px}
+.pd .wm{max-height:52px;max-width:80%;object-fit:contain;object-position:left}
+.pd .top{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:28px;align-items:start}
+.pd .tag{font-size:20px;margin:12px 0 4px}
+.pd .pr{font-size:32px;font-weight:700;margin:14px 0 2px}
+.buy{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.qty{display:flex;align-items:center;border:1px solid #a8d4f0;border-radius:999px}
+.qty button{border:0;background:none;width:44px;height:44px;font-size:18px}.qty span{min-width:22px;text-align:center}
+.lblbox{background:#fff;border:1px solid var(--line)!important;padding:20px;border:0;width:100%;cursor:zoom-in}
+.lblbox img{width:100%;display:block;box-shadow:0 1px 4px rgb(0 0 0/.15)}
+.bottle{width:100%;height:420px;background:var(--tint);padding:24px;display:flex;align-items:flex-end;justify-content:center}.bottle img{height:100%;max-width:100%;object-fit:contain}
+.who{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;border-top:1px solid var(--line);padding-top:24px}
+.slot{aspect-ratio:4/5;background:var(--ice);border:1px dashed #8fbfe0;border-radius:18px;display:grid;place-items:center;text-align:center;padding:16px;font-size:13px;color:var(--mute);overflow:hidden;position:relative}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.who h3{font-size:22px;margin:0 0 8px}
+.who dl{margin:0;display:grid;grid-template-columns:150px minmax(0,1fr);gap:8px 16px;font-size:15px}
+.who dt{color:var(--mute)}.who dd{margin:0}
+@media(max-width:760px){.pd .top,.who{grid-template-columns:1fr}.who dl{grid-template-columns:1fr}.who dt{margin-top:6px}}
+.ci{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:14px;padding:16px 24px;border-bottom:1px solid var(--line);align-items:center}
+.ci img{width:96px;height:72px;object-fit:contain;background:var(--tint);padding:6px}
+.ci h4{margin:0 0 6px;font-size:15px}
+.sum{padding:20px 24px;display:grid;gap:8px;font-size:15px}
+.sum .r{display:flex;justify-content:space-between;gap:12px}
+.sum .tot{font-size:20px;font-weight:700;border-top:1px solid var(--line);padding-top:10px}
+.freq{display:grid;gap:6px;margin:4px 0 8px}
+.freq label{display:flex;gap:8px;align-items:center}
+.empty{padding:40px 24px;color:var(--mute)}
+.modal{position:fixed;inset:0;z-index:80;display:none;place-items:center;background:rgb(0 0 0/.45);padding:16px}
+.modal.on{display:grid}
+.modal>div{background:#fff;max-width:560px;width:100%;padding:32px;border-radius:6px;max-height:90vh;overflow:auto}
+.modal h3{font-size:26px;margin-bottom:10px}
+.opts{display:grid;gap:8px;margin:16px 0}
+.opts button{text-align:left;background:#fff;border:1px solid #a8d4f0;border-radius:999px;padding-inline:20px!important;padding:12px 14px;min-height:44px;font-weight:500}
+.opts button:hover{border-color:var(--blue);color:var(--blue)}
+.zoom{position:fixed;inset:0;z-index:70;background:rgb(255 255 255/.97);overflow:auto;display:none;cursor:zoom-out}
+.zoom.on{display:block}.zoom img{display:block;width:max(100%,1800px);padding:40px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:4px;z-index:90;font-size:14px;transition:transform .3s;max-width:90vw}
+.toast{visibility:hidden}.toast.on{transform:translate(-50%,0);visibility:visible}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer narrow" id="cdrawer" aria-hidden="true"><div class="dtop"><b>Your cart</b><button class="x" data-close>Close</button></div><div id="cbody"></div></aside>
+<div class="zoom" id="zoom"><img id="zimg" alt=""></div>
+<div class="modal" id="quiz" role="dialog" aria-modal="true"><div>
+  <h3>What's right for me?</h3><p class="small">Choose the person you would like to be.</p>
+  <div class="opts" id="qopts"></div>
+  <button class="x" data-mclose style="display:block;margin-left:auto">Cancel</button>
+</div></div>
+<div class="modal" id="done" role="dialog" aria-modal="true"><div>
+  <h3>Thank you for your order.</h3>
+  <p id="dtext"></p>
+  <p class="small">All Water LLC is a critical design project. Nothing was charged and nothing will ship.</p>
+  <button class="pill" data-mclose style="margin-top:8px">Keep shopping</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
 <script>
-(function () {
-  // ---------- Content ----------
-  var SECTIONS = [
-    { name: 'Everyday Water', short: 'Everyday', items: ['designed','corporate','goodenough','lookslike','sleek','smart'] },
-    { name: 'Premium Water', short: 'Premium', items: ['better','proper'] },
-    { name: 'Sport Water', short: 'Sport', items: ['inshape','elite'] },
-    { name: 'Good Water', short: 'Good', items: ['activist','recycle','canned','responsible'] },
-    { name: 'Family Water', short: 'Family', items: ['girlmom','goodmom','prettygirl','strongboy','bigkid'] },
-    { name: 'Opinion Water', short: 'Opinion', items: ['tough','woke','honest'] }
-  ];
-  var PET = 'PET bottle', AB = 'Aluminum bottle', AC = 'Aluminum can', CT = 'Carton';
-  var P = {
-    designed:   { name: 'Designed', c: PET, v: '500mL', tag: 'Water, but make it intentional.', rest: '', pay: 'the feeling that someone made decisions.', how: 'three waves stacked like a mood board, a condensed font locked in a dark blue box so it reads as a logo, and the word “DESIGNED” printed as the name, in case the layers didn’t make it obvious. The water sits behind all of it, clear and unconsulted.', extra: 'It’s water wearing its own mood board.' },
-    corporate:  { name: 'Corporate Hydration', c: PET, v: '500mL', tag: 'Trusted by everyone.', rest: 'The mountain, the blue, the name you’ve seen a thousand times.', pay: 'never having to think about it.', how: 'a mountain no one has visited, a blue no one can object to, a design built to offend nobody.' },
-    goodenough: { name: 'Good Enough', c: PET, v: '500mL', tag: 'For busy families.', rest: 'Because sometimes you just need them to drink some water.', pay: 'permission to stop worrying.', how: 'a cheerful no-frills label that quietly argues against every other bottle in this aisle.' },
-    lookslike:  { name: 'Looks Like Good Water', c: PET, v: '500mL', tag: 'A smart choice.', rest: 'Look at that splash. Clean, right?', pay: 'enough proof, by looking, for a purchase that takes two seconds.', how: 'a splash image, a “smart choice” badge and the word “minerals”. It’s store-brand shorthand for clean.' },
-    sleek:      { name: 'Sleek', c: PET, v: '500mL', tag: 'Sophistication, but on a budget.', rest: 'All the look of premium water, at a price you won’t have to explain.', pay: 'good taste, from a distance.', how: 'a smooth blue gradient, airy lettering and as few words as possible. That’s what premium looks like.' },
-    smart:      { name: 'Smart', c: PET, v: '500mL', tag: 'For people who read the label.', rest: 'Twelve milligrams of magnesium. We sold you the feeling of being smart.', pay: 'being the person who understands the bottle.', how: 'deep navy, thin spaced-out type, a chemical symbol small enough to feel like a secret.' },
-    better:     { name: 'Better', c: PET, v: '500mL', tag: 'Better. Vapor-distilled. Cloud-purified.', rest: 'Better than what? That part is up to you.', pay: 'being above ordinary water, whatever that means.', how: 'one confident word, stacked tall, and technical terms that sound expensive.' },
-    proper:     { name: 'Proper', c: PET, v: '500mL', tag: 'Water for a proper table.', rest: 'Set it next to the good glasses.', pay: 'looking like a host who knows what they’re doing.', how: 'formal type, a tall bottle and quiet bubbles. These are the cues of restaurant tables and dinner parties.' },
-    inshape:    { name: 'In Shape', c: PET, v: '500mL', tag: 'Not sugary water.', rest: 'Fuel your routine. Drink like you just finished one.', pay: 'being seen as someone who works out.', how: 'a sport stripe, a lightning bolt and the word “electrolytes”, for sweat you may or may not have produced.' },
-    elite:      { name: 'Elite Athlete', c: PET, v: '500mL', tag: 'We turned thirst into a performance problem.', rest: '9+ pH. Electrolytes. Same as regular water.', pay: 'being serious about something.', how: 'numbers, hard black type and the word “athlete” printed where you can see it.' },
-    activist:   { name: 'Activist', c: AB, v: '500mL', tag: 'Designed to make you feel proactive.', rest: 'Join the movement, one purchase at a time.', pay: 'taking part, without the meetings.', how: 'ocean waves, a hand-drawn script and buttons that say “I care”. The back of the label also says Follower.' },
-    recycle:    { name: 'I Recycle Things', c: AB, v: '500mL', tag: 'Made for another life.', rest: 'Infinitely recyclable aluminum, for infinitely responsible people.', pay: 'an identity: the person who recycles.', how: 'dense blue columns of facts, a globe and the word “recyclable” printed many times. The rest depends on you.' },
-    canned:     { name: 'Canned Water', c: AC, v: '500mL', tag: 'We packaged water in a can.', rest: 'That’s literally all we did.', pay: 'being early to something.', how: 'white space, a quiet startup wordmark and a container change presented as an invention.' },
-    responsible:{ name: 'Responsible', c: AB, v: '500mL', tag: 'Reusable water.', rest: 'Refill it, carry it, feel good about it.', pay: 'feeling proactive at checkout.', how: 'brushed metal, a single drop icon and the word “reusable”. Whether you reuse it is a separate matter.' },
-    girlmom:    { name: 'Girl Mom', c: PET, v: '250mL', tag: 'Sweet from the very first sip.', rest: 'Pretty enough for the nursery shelf.', pay: 'your daughter’s water matching her room.', how: 'pink, a bear with a bow and a label made for being photographed.' },
-    goodmom:    { name: 'Good Mom', c: PET, v: '250mL', tag: '#1 makes you a good mom.', rest: 'Because you want the best for your baby.', pay: 'proof that you’re doing it right.', how: 'soft lavender, a smiling baby, a #1 badge and a long list of things it doesn’t contain.' },
-    prettygirl: { name: 'Pretty Girl', c: PET, v: '250mL', tag: 'For the prettiest girls in school.', rest: 'Sparkle at every lunch break.', pay: 'your daughter feeling chosen.', how: 'pink, a princess, curly script and a promise about being pretty.' },
-    strongboy:  { name: 'Strong Boy', c: PET, v: '250mL', tag: 'Big strong boy water.', rest: 'Make sure everyone knows how big and strong you are.', pay: 'your son being seen as tough.', how: 'a superhero, a fist, a starburst and primary colors at full volume.' },
-    bigkid:     { name: 'Big Kid', c: PET, v: '250mL', tag: 'For kids who can do it on their own.', rest: 'Their first water, all by themselves.', pay: 'a milestone.', how: 'bright blue, a friendly whale and the words “on their own”. Growing up, in a small bottle.' },
-    tough:      { name: 'Tough', c: AC, v: '500mL', tag: 'Not for everyone.', rest: 'Gothic type. Gold on black. A creature that looks like it means something.', pay: 'a personality you can hold at a party.', how: 'borrows the look of beer cans, metal records and tattoo art, so ordinary water reads as rebellion.' },
-    woke:       { name: 'Woke', c: CT, v: '500mL', tag: 'You’ll look woke with this one.', rest: 'Clean white box. Strong black type. Seen in all the right hands.', pay: 'being seen caring in public.', how: 'a stark white carton and blunt bold type. It says “conscious” from across the room.' },
-    honest:     { name: 'We’re Honest', c: CT, v: '500mL', tag: 'Full disclosure.', rest: 'Every material, every claim, every certification, right here on the box.', pay: 'trusting that someone else checked.', how: 'tables, analyses and seals. Transparency you probably won’t read.' }
-  };
-  // measured title and label sizes (Figma units) from the exports
-  var META = {"designed": {"title": {"w": 155.0, "h": 34.33}, "label": {"w": 469.0, "h": 124.0}}, "corporate": {"title": {"w": 415.67, "h": 45.67}, "label": {"w": 469.0, "h": 124.33}}, "goodenough": {"title": {"w": 285.0, "h": 35.33}, "label": {"w": 472.0, "h": 137.0}}, "lookslike": {"title": {"w": 467.0, "h": 36.67}, "label": {"w": 469.0, "h": 119.33}}, "sleek": {"title": {"w": 111.0, "h": 32.0}, "label": {"w": 469.0, "h": 137.0}}, "smart": {"title": {"w": 98.33, "h": 34.33}, "label": {"w": 469.0, "h": 287.0}}, "better": {"title": {"w": 171.0, "h": 34.33}, "label": {"w": 439.33, "h": 260.33}}, "proper": {"title": {"w": 183.67, "h": 35.33}, "label": {"w": 454.0, "h": 237.67}}, "inshape": {"title": {"w": 203.0, "h": 46.0}, "label": {"w": 469.67, "h": 138.0}}, "elite": {"title": {"w": 239.33, "h": 33.67}, "label": {"w": 446.0, "h": 284.0}}, "activist": {"title": {"w": 175.0, "h": 36.67}, "label": {"w": 464.0, "h": 253.67}}, "recycle": {"title": {"w": 415.0, "h": 36.33}, "label": {"w": 463.0, "h": 273.0}}, "canned": {"title": {"w": 291.0, "h": 35.33}, "label": {"w": 464.67, "h": 284.0}}, "responsible": {"title": {"w": 304.33, "h": 35.67}, "label": {"w": 455.67, "h": 287.0}}, "girlmom": {"title": {"w": 218.0, "h": 42.33}, "label": {"w": 471.67, "h": 117.0}}, "goodmom": {"title": {"w": 231.33, "h": 35.33}, "label": {"w": 472.0, "h": 117.0}}, "prettygirl": {"title": {"w": 208.0, "h": 45.67}, "label": {"w": 469.0, "h": 117.0}}, "strongboy": {"title": {"w": 253.0, "h": 35.33}, "label": {"w": 472.0, "h": 117.0}}, "bigkid": {"title": {"w": 145.0, "h": 36.0}, "label": {"w": 469.0, "h": 110.33}}, "tough": {"title": {"w": 96.67, "h": 42.0}, "label": {"w": 464.67, "h": 284.0}}, "woke": {"title": {"w": 112.33, "h": 47.0}, "label": {"w": 353.33, "h": 238.33}}, "honest": {"title": {"w": 345.0, "h": 35.33}, "label": {"w": 387.33, "h": 295.0}}};
+{
+const PET='PET bottle',AB='Aluminum bottle',AC='Aluminum can',CT='Carton';
+// key, name, aisle, container, mL, price, tagline, paying for, target customer, where we find them, what the label promises, photo brief
+const P=[
+ ['goodenough','Good Enough','Everyday',PET,500,.89,'For busy families.','Permission to stop worrying.','Parents with three kids and one free hand','Bulk aisle, bottom shelf','That it’s fine. It is.','Parent loading a car trunk with a crying toddler in the back'],
+ ['lookslike','Looks Like Good Water','Everyday',PET,500,.99,'A smart choice.','Enough proof, by looking, for a two-second purchase.','Anyone in a checkout line','The fridge next to the register','Minerals, a splash, a badge','Person in a queue, phone in hand, not looking at the bottle'],
+ ['corporate','Corporate Hydration','Everyday',PET,500,1.29,'Trusted by everyone.','Never having to think about it.','Office managers ordering for 40 people','Conference rooms, vending machines','A mountain no one has visited','Office worker in a lanyard at a meeting table'],
+ ['designed','Designed','Everyday',PET,500,2.49,'Water, but make it intentional.','The feeling that someone made decisions.','Junior designers, 24–30','Design studios, co-working kitchens','That your water was chosen, not grabbed','Young creative with a tote bag and a laptop full of stickers'],
+ ['sleek','Sleek','Everyday',PET,500,3.99,'Sophistication, but on a budget.','Good taste, from a distance.','First-job professionals who want to look senior','Airport newsstands','Premium, from across the room','Young professional in a slightly-too-big blazer'],
+ ['smart','Smart','Everyday',PET,500,7.50,'For people who read the label.','Being the person who understands the bottle.','Podcast listeners who mention studies','Gyms with a juice bar','12 mg of magnesium, explained','Man in a quarter-zip reading his phone in a café'],
+ ['better','Better','Premium',PET,500,29.00,'Better. Vapor-distilled. Cloud-purified.','Being above ordinary water, whatever that means.','People who say “I only drink” before a brand','Boutique hotels, wellness studios','That you are not ordinary','Woman in athleisure holding a bottle at eye level'],
+ ['proper','Proper','Premium',PET,500,85.00,'Water for a proper table.','Looking like a host who knows what they’re doing.','Dinner-party hosts','Restaurant tables, wine shops','Taste, manners, a good table','Host setting a table with linen napkins and candles'],
+ ['inshape','In Shape','Sport',PET,500,8.99,'Not sugary water.','Being seen as someone who works out.','People who bought the gym membership in January','Gym lobbies','Electrolytes, a lightning bolt','Person in brand-new running shoes, not sweating'],
+ ['elite','Elite Athlete','Sport',PET,500,39.00,'We turned thirst into a performance problem.','Being serious about something.','Weekend runners with a smartwatch','Marathon expos, running stores','9+ pH and seriousness','Runner checking a watch at a red light'],
+ ['activist','Activist','Good',AB,500,14.00,'Designed to make you feel proactive.','Taking part, without the meetings.','People who repost','Campus cafés, climate marches','That buying is taking part','Student with a hand-painted sign and a phone up'],
+ ['recycle','I Recycle Things','Good',AB,500,9.00,'Made for another life.','An identity: the person who recycles.','People who rinse the jar','Co-ops, office recycling corners','That the bottle has a future','Person sorting cans into three bins at home'],
+ ['canned','Canned Water','Good',AC,500,6.00,'We packaged water in a can.','Being early to something.','Early adopters','Start-up fridges, festivals','Innovation, in a can','Founder in a hoodie at a standing desk'],
+ ['responsible','Responsible','Good',AB,500,120.00,'Reusable water.','Feeling proactive at checkout.','People who own four reusable bottles','Outdoor stores, eco pop-ups','That you will refill it','Hiker with a carabiner full of bottles, at a store counter'],
+ ['bigkid','Big Kid','Family',PET,250,4.99,'For kids who can do it on their own.','A milestone.','Parents of four-year-olds','Lunchbox aisle','Growing up','Small child holding a bottle with both hands, parent watching'],
+ ['strongboy','Strong Boy','Family',PET,250,11.00,'Big strong boy water.','Your son being seen as tough.','Parents of boys','Soccer practice sidelines','That he is strong','Boy in a superhero T-shirt flexing for a parent’s phone'],
+ ['prettygirl','Pretty Girl','Family',PET,250,16.00,'For the prettiest girls in school.','Your daughter feeling chosen.','Parents of girls','School pick-up, birthday parties','That she is pretty','Girl in a tutu at a birthday party'],
+ ['girlmom','Girl Mom','Family',PET,250,22.00,'Sweet from the very first sip.','Your daughter’s water matching her room.','New mothers of daughters','Baby showers, nursery shelfies','A matching nursery','Mother photographing a pink nursery shelf'],
+ ['goodmom','Good Mom','Family',PET,250,48.00,'#1 makes you a good mom.','Proof that you’re doing it right.','First-time mothers','Pediatrician waiting rooms','That you are doing it right','Tired mother holding a newborn, reading a label'],
+ ['tough','Tough','Opinion',AC,500,18.00,'Not for everyone.','A personality you can hold at a party.','People who want to look dangerous at a party','Bars, venues, skate shops','Rebellion, in gold','Guy in a band T-shirt holding a can at a house party'],
+ ['honest','We’re Honest','Opinion',CT,500,12.00,'Full disclosure.','Trusting that someone else checked.','People who say they read the fine print','Natural grocery stores','Transparency you won’t read','Shopper squinting at the back of a carton'],
+ ['woke','Woke','Opinion',CT,500,24.00,'You’ll look woke with this one.','Being seen caring in public.','People who want to be seen holding it','Art fairs, gallery openings','That you care, visibly','Person at a gallery opening holding the carton logo-out']
+].map((r,i)=>{const [k,n,a,c,ml,p,tag,pay,who,where,promise,brief]=r;return{k,n,a,c,ml,p,tag,pay,who,where,promise,brief}});
+const BY=Object.fromEntries(P.map(x=>[x.k,x]));
+const TABS=[['all','All water'],['Everyday','Everyday'],['Premium','Premium'],['Sport','Sport'],['Good','Good for the planet'],['Family','For families'],['Opinion','With an opinion']];
+const $=s=>document.querySelector(s);
+const money=v=>'$'+v.toFixed(2);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const H=x=>({[PET]:x.ml>300?100:66,[AB]:90,[AC]:78,[CT]:86})[x.c];
+const I=(k,t)=>(t==='cut'&&(t='cut2'),`img/${t}/${k}.${t==='title'?'png':t==='people'?'jpg':'webp'}`);
+const bot=P.map(x=>`<button data-open="${x.k}" aria-label="${esc(x.n)}, ${money(x.p)}" title="${esc(x.n)} · ${money(x.p)}"><img src="${I(x.k,'cut')}" alt="" style="height:${H(x)}%"></button>`).join('');
+$('#mqBottles').innerHTML=bot+bot.replace(/<button /g,'<button tabindex="-1" aria-hidden="true" ');
+const AR={activist:4.773,better:4.981,bigkid:4.028,canned:8.236,corporate:9.102,designed:4.515,elite:7.109,girlmom:5.15,goodenough:8.066,goodmom:6.547,honest:9.764,inshape:4.413,lookslike:12.736,prettygirl:4.555,proper:5.198,recycle:11.422,responsible:8.533,sleek:3.469,smart:2.864,strongboy:7.16,tough:2.302,woke:2.39};
+const COL={goodenough:'#1d5fb0',lookslike:'#3b78b8',corporate:'#1f5ea8',designed:'#173e8c',sleek:'#1e64a8',smart:'#16306e',better:'#3c9cc4',proper:'#2b45a3',inshape:'#1846b8',elite:'#d23a2a',activist:'#1d3f8a',recycle:'#3b7cc4',canned:'#222',responsible:'#8a8a86',bigkid:'#4fa3e0',strongboy:'#e0392b',prettygirl:'#d95d97',girlmom:'#d1687f',goodmom:'#8467b0',tough:'#b38a2a',honest:'#2e9fd8',woke:'#111'};
+const brs=P.map(x=>`<button data-open="${x.k}" aria-label="${esc(x.n)}" title="${esc(x.n)}" style="width:${Math.round(24*Math.min(AR[x.k],8))}px;--c:${COL[x.k]};--m:url(${I(x.k,'title')})"></button>`).join('');
+$('#mqBrands').innerHTML=brs+brs.replace(/<button /g,'<button tabindex="-1" aria-hidden="true" ');
 
-  // ---------- Build the spread list ----------
-  var SPREADS = [];  // each: {kind, name, build(), ...}
-  function imgSpread(src, name) { SPREADS.push({ kind: 'img', name: name, src: src }); }
-  imgSpread('img/f_welcome.webp', 'Welcome');
-  SPREADS.push({ kind: 'contents', name: 'Contents' });
-  SPREADS.push({ kind: 'img', name: 'Our Story', src: 'img/f_story.webp', cap: 'The All Water Family, №01-22' });
-  imgSpread('img/f_source.webp', 'Our Water Source');
-  SPREADS.push({ kind: 'guide', name: 'Our Products' });
-  var num = 0, firstRange = null;
-  SECTIONS.forEach(function (sec) {
-    sec.start = SPREADS.length + 1;
-    if (firstRange === null) firstRange = SPREADS.length + 1;
-    SPREADS.push({ kind: 'opener', name: sec.name, sec: sec });
-    sec.items.forEach(function (k) { num++; P[k].num = num; P[k].sec = sec; SPREADS.push({ kind: 'product', name: P[k].name, key: k }); });
-  });
-  var WHY = SPREADS.length + 1; SPREADS.push({ kind: 'why', name: 'Why Choose Us' });
-  var ORD = SPREADS.length + 1; SPREADS.push({ kind: 'order', name: 'Ordering & Retail' });
-  var CON = SPREADS.length + 1; SPREADS.push({ kind: 'contact', name: 'Contact Us' });
-  var N = SPREADS.length, LAST = N + 1;
-  // page numbers: cover = 1, spread k has pages 2k and 2k+1
-  function pl(k) { return 2 * k; } function pr(k) { return 2 * k + 1; }
-  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+$('#fshop').innerHTML=TABS.map(([k,t])=>`<a href="#shop" data-tab="${k}">${t}</a>`).join('')+'<a href="#" data-quiz>What is right for me?</a><a href="#compare">How we compare</a>';
+const BEST=[['goodenough','Best Seller'],['goodmom','Best Seller'],['proper','Staff Pick'],['responsible','Most Expensive'],['canned','New']];
+$('#best').innerHTML=BEST.map(([k,b])=>{const x=BY[k];return`<article class="bs"><button class="im" data-open="${k}" aria-label="View ${esc(x.n)}"><span class="badge">${b}</span><img src="${I(k,'cut')}" alt="${esc(x.n)}" style="--h:${H(x)}"></button><h3>${esc(x.n)}</h3><p>${esc(x.tag)}</p><p class="pr price">${money(x.p)}</p></article>`}).join('');
+const CATS=[['Family','For families','Small bottles, big feelings.','var(--sky2)',[['girlmom',10,6,33,-16],['goodmom',58,10,32,14],['bigkid',31,24,37,0]]],['Opinion','With an opinion','Water with something to say.','var(--sky2)',[['woke',8,18,30,0],['tough',33,6,27,-14],['honest',61,14,30,6]]],['Premium','Premium','For people who want to be above it.','var(--ice)',[['better',5,17,22,0],['proper',36,7,28,0],['smart',68,18,22,0]]]];
+$('#cats').innerHTML=CATS.map(([k,t,d,c,ks])=>`<a class="cat" href="#shop" data-tab="${k}"><div class="pic" style="background:${c}">${ks.map(([y,l,tp,w,rot])=>`<img src="${I(y,'cut')}" alt="" style="left:${l}%;top:${tp}%;width:${w}%;transform:rotate(${rot}deg)">`).join('')}</div><b>${t}</b><span>${d}</span></a>`).join('');
+const CR=[['Water inside',[1,1,1]],['Tells people who you are',[1,0,1]],['Priced by your personality',[1,0,1]],['Admits it',[1,1,0]]];
+$('#ctable').innerHTML=`<thead><tr><th></th><th><img src="${I('designed','cut')}" alt="">All Water LLC</th><th><svg class="ic" viewBox="0 0 64 70" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10h14M27 10v6"/><path d="M14 18h26v8H14z"/><path d="M40 21h8a6 6 0 0 1 6 6v6h-6v-4h-8"/><path d="M51 40c-2 3-3 5-3 6.5a3 3 0 0 0 6 0c0-1.5-1-3.5-3-6.5z" fill="#111" stroke="none"/><path d="M51 52v4M51 61v3" stroke-dasharray="1 0"/><path d="M6 60h52"/></svg>Tap water</th><th><svg class="ic" viewBox="0 0 40 70" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h8v6h-8z"/><path d="M16 10c0 4-7 6-7 13v40a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3V23c0-7-7-9-7-13"/><path d="M9 32h22M9 50h22"/></svg>Other water</th></tr></thead><tbody>`+CR.map(([t,v])=>`<tr><td>${t}</td>${v.map(o=>`<td>${o?'<span class="ok" aria-label="Yes">✓</span>':'<span class="no" aria-label="No">✕</span>'}</td>`).join('')}</tr>`).join('')+'</tbody>';
+function speed(){const v=30;document.querySelectorAll('.mq .track').forEach(t=>{const w=t.scrollWidth/2;if(w)t.style.setProperty('--dur',(w/v).toFixed(1)+'s')})}
+addEventListener('load',speed);addEventListener('resize',speed);speed();
+$('#nl').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('Subscribed. Expect the same water, more often.')});
+addEventListener('scroll',()=>$('#hdr').classList.toggle('scrolled',scrollY>10),{passive:true});
 
-  // ---------- DOM helpers ----------
-  function el(tag, cls, html, style) { var e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; if (style) e.style.cssText = style; return e; }
-  function chrome(sp) {
-    sp.appendChild(el('div', 'blockR')); sp.appendChild(el('div', 'blockL'));
-    [746, 747.1, 748.2, 749.3].forEach(function (y) { sp.appendChild(el('div', 'edge', null, 'left:0;top:' + y + 'px')); });
-    sp.appendChild(el('div', 'edge', null, 'left:529px;top:746px'));
-    sp.appendChild(el('div', 'pageL')); sp.appendChild(el('div', 'pageR')); sp.appendChild(el('div', 'spine'));
-  }
-  function folio(sp, k, side) { sp.appendChild(el('div', 'folio ' + side, String(side === 'l' ? pl(k) : pr(k)))); }
-  function titleRule(sp, text, x) {
-    sp.appendChild(el('div', 'h1', text, 'left:' + x + 'px;top:42px'));
-    sp.appendChild(el('div', 'rule', null, 'left:' + x + 'px;top:95px;width:' + (x < 500 ? 462 : 468) + 'px'));
-  }
-  var VER = '8'; // bump when images change so browsers fetch fresh copies
-  function img(src, cls, style) { var i = el('img', cls, null, style); i.src = src + '?v=' + VER; i.alt = ''; i.draggable = false; return i; }
+const tileHTML=x=>`<article class="tile">
+   <button class="im" data-open="${x.k}" aria-label="View ${esc(x.n)}"><img src="${I(x.k,'cut')}" alt="${esc(x.n)}" style="--h:${H(x)}" loading="lazy"></button>
+   <div class="tx"><h3>${esc(x.n)}</h3><p class="for">For ${esc(x.who.charAt(0).toLowerCase()+x.who.slice(1))}</p>
+   <div class="row"><b class="price">${money(x.p)}</b><span class="small">${x.ml} mL · ${x.c}</span></div>
+   <span class="sp"></span><button class="pill" data-add="${x.k}">Add to cart</button></div></article>`;
+let tab='all',sort='feat';
+$('#tabs').innerHTML=TABS.map(([k,t])=>`<button data-tab="${k}" aria-pressed="false">${t}</button>`).join('');
+function grid(){
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tab===tab));
+  let L=P.filter(x=>tab==='all'||x.a===tab);
+  if(sort==='lo')L=[...L].sort((a,b)=>a.p-b.p);if(sort==='hi')L=[...L].sort((a,b)=>b.p-a.p);
+  $('#grid').innerHTML=L.map(tileHTML).join('');
+}
+$('#sort').addEventListener('change',e=>{sort=e.target.value;grid()});grid();
 
-  var built = {};
-  function build(k) {             // k: 0 cover, 1..N spreads, LAST back
-    if (built[k]) return built[k];
-    var sp;
-    if (k === 0 || k === LAST) {
-      sp = el('div', 'sp single'); sp.appendChild(img(k === 0 ? 'img/cover.webp' : 'img/back.webp', 'full'));
-      return built[k] = sp;
-    }
-    var S = SPREADS[k - 1];
-    sp = el('div', 'sp');
-    chrome(sp);
-    if (S.kind === 'img') {
-      sp.appendChild(img(S.src, 'pages'));
-      if (S.cap) sp.appendChild(el('div', 'figcap', S.cap));
-      return built[k] = sp;
-    }
-    if (S.kind === 'product') {
-      var d = P[S.key], m = META[S.key];
-      sp.appendChild(img('img/ad/' + S.key + '.webp', 'ad'));
-      var t = img('img/title/' + S.key + '.png', 'p-title', 'width:' + m.title.w + 'px;height:' + m.title.h + 'px');
-      sp.appendChild(t);
-      sp.appendChild(el('div', 'rule p-rule'));
-      sp.appendChild(img('img/bottle/' + S.key + '.webp', 'p-bottle zoomable'));
-      var html = '<p>' + d.c + ' · ' + d.v + ' · ' + d.sec.short + '</p>' +
-        '<p><b>' + d.tag + '</b>' + (d.rest ? ' ' + d.rest : '') + '</p>' +
-        '<p><b>What you’re paying for:</b> ' + d.pay + '</p>' +
-        '<p><b>How it’s done:</b> ' + d.how + '</p>' +
-        (d.extra ? '<p>' + d.extra + '</p>' : '') +
-        '<p><b>Ingredients:</b> water.</p>';
-      sp.appendChild(el('div', 'body p-desc', html));
-      sp.appendChild(el('div', 'rule p-caprule'));
-      sp.appendChild(el('div', 'p-cap', '<span>Label unwrapped</span><span>№' + pad2(d.num) + '</span>'));
-      var box = el('div', 'p-labelbox');
-      box.appendChild(img('img/label/' + S.key + '.webp', 'zoomable', 'width:' + Math.min(468, m.label.w) + 'px;height:auto;max-height:294px'));
-      sp.appendChild(box);
-      folio(sp, k, 'r');
-    } else if (S.kind === 'opener') {
-      var words = S.sec.name.split(' ');
-      var w = el('div', 'op-word', words[0] + '<br>' + words.slice(1).join(' '));
-      w.style.fontSize = fitWord(words) + 'px';
-      sp.appendChild(w);
-      sp.appendChild(el('div', 'op-list', S.sec.items.map(function (key) { return '№' + pad2(P[key].num) + ' ' + P[key].name; }).join('<br>')));
-    } else if (S.kind === 'guide') {
-      titleRule(sp, 'Our Products', 32);
-      sp.appendChild(el('div', 'body', '<p>Every water in this catalogue is the same on the inside. On the outside, each one is designed for a different customer, aisle and price. To help you find yours, every product page includes:</p>' +
-        '<p><b>Name:</b> what the bottle calls<br>itself, and what it calls you.</p>' +
-        '<p><b>Container:</b> plastic, aluminum, can or<br>carton. The water does not notice.</p>' +
-        '<p><b>Volume:</b> 250mL or 500mL.</p>' +
-        '<p><b>Section:</b> Everyday, Premium, Sport,<br>Good, Family or Opinion.</p>' +
-        '<p><b>What you’re paying for:</b> the feeling<br>included with your purchase.</p>' +
-        '<p><b>Ingredients:</b> water.</p>', 'left:32px;top:137px;width:320px;font-size:14px;line-height:17px'));
-      sp.appendChild(el('div', 'h1', 'The name', 'left:551px;top:52px'));
-      sp.appendChild(el('div', 'rule', null, 'left:551px;top:122px;width:468px'));
-      sp.appendChild(img('img/guide_bottle.webp', 'zoomable', 'left:551px;top:142px;width:190px;height:270px'));
-      sp.appendChild(el('div', 'body', '<p>Container, volume, section</p><p><b>Here you will read a description of exactly what you are buying.</b></p><p><b>What you’re paying for:</b> this section will tell you what you are paying for.</p><p><b>How it’s done:</b> here we will break down how you are being sold to.</p><p><b>Ingredients:</b> water.</p>', 'left:767px;top:142px;width:230px'));
-      sp.appendChild(el('div', 'rule', null, 'left:551px;top:432px;width:468px'));
-      sp.appendChild(el('div', 'p-cap', '<span>Label unwrapped</span><span>№00</span>', 'top:436px'));
-      sp.appendChild(img('img/guide_label.webp', 'zoomable', 'left:550px;top:535px;width:471px;height:139px'));
-      folio(sp, k, 'l'); folio(sp, k, 'r');
-    } else if (S.kind === 'contents') {
-      titleRule(sp, 'Contents', 32);
-      var entries = [
-        ['Our Story', 'How did we manage to sell the same product in so many different ways and prices?', 3],
-        ['Our Water Source', 'All of our water comes from the same place and is filtered exactly the same way.', 4],
-        ['Our Products', 'All of the water is the same inside, but we put in hard work for it all to feel different.', 5],
-        ['Why Choose All Water LLC', 'We have the most convincing design. That’s all.', WHY],
-        ['Ordering &amp; Retail Information', 'How to contact us to get your personal water lie going.', ORD],
-        ['Contact Us', 'Let’s make a wealthier tomorrow.', CON]
-      ];
-      entries.forEach(function (e, i) {
-        var x = i < 3 ? 32 : 559, y = 155 + (i % 3) * (i < 3 ? 126 : 118.5);
-        sp.appendChild(el('div', 'toc-n', pad2(i + 1), 'left:' + x + 'px;top:' + y + 'px'));
-        sp.appendChild(el('div', 'toc-t', e[0], 'left:' + (x + 64) + 'px;top:' + (y + 8) + 'px'));
-        sp.appendChild(el('div', 'toc-dp', '<div class="toc-d" style="width:' + (i < 3 ? 240 : 290) + 'px">' + e[1] + '</div><div class="toc-p">p. ' + pad2(pl(e[2])) + '</div>', 'left:' + (x + 64) + 'px;top:' + (y + 31) + 'px'));
-      });
-    } else if (S.kind === 'why') {
-      titleRule(sp, 'Why Choose Us', 32);
-      sp.appendChild(el('div', 'body', '<p><b>We have the most convincing design. That’s all.</b></p><p>Same source. Same filtration. Same taste.<br>The only thing we change is the label.</p>', 'left:32px;top:156px;width:360px'));
-      var stack = el('div', null, null, 'left:591px;top:27px;width:397px;display:flex;flex-direction:column;gap:6px');
-      ['corporate', 'goodenough', 'lookslike', 'inshape', 'goodmom', 'strongboy'].forEach(function (key) { stack.appendChild(img('img/label/' + key + '.webp', 'zoomable', 'width:397px;height:auto;mix-blend-mode:multiply')); });
-      sp.appendChild(stack);
-      folio(sp, k, 'r');
-    } else if (S.kind === 'order') {
-      titleRule(sp, 'Ordering &amp; Retail', 32);
-      sp.appendChild(el('div', 'body', '<p><b>How to order:</b></p><p>1. Choose the person you would like to be.</p><p>2. Find the matching water.</p><p>3. Buy it anywhere water is sold.</p><p>All Water LLC products are available wherever there is a shelf, a fridge or a vending machine.</p>', 'left:32px;top:156px;width:360px'));
-      sp.appendChild(el('div', 'h1', 'Order Form', 'left:551px;top:42px'));
-      sp.appendChild(el('div', 'rule', null, 'left:551px;top:95px;width:468px'));
-      var f = el('div', null, null, 'left:551px;top:156px;width:468px;display:flex;flex-direction:column;gap:13px');
-      f.appendChild(el('div', 'body', '<p>Tick one or more:</p>', 'font-size:13px'));
-      ['Smart', 'Tough', 'Responsible', 'A good mom', 'An athlete', 'Better', 'Woke', 'Proper'].forEach(function (o) { f.appendChild(el('div', 'form-row', '<span class="box"></span>' + o)); });
-      sp.appendChild(f);
-      sp.appendChild(el('div', 'body', '<p>Quantity: as needed.</p><p>Price: whatever the feeling is worth to you.</p>', 'left:551px;top:450px;width:468px;font-size:13px;line-height:17px'));
-      sp.appendChild(el('div', 'body', 'Signature', 'left:551px;top:640px;font-size:13px'));
-      sp.appendChild(el('div', 'rule', null, 'left:625px;top:654px;width:394px'));
-      folio(sp, k, 'r');
-    } else if (S.kind === 'contact') {
-      titleRule(sp, 'Contact Us', 32);
-      sp.appendChild(el('div', 'body', '<p><b>Let’s make a wealthier tomorrow.</b></p><p>Questions about our water?<br>There’s nothing to report.</p><p>Questions about our labels?<br>We’d love to talk.</p><p>All Water LLC<br>New York, NY 10001, USA</p>', 'left:32px;top:156px;width:360px'));
-      sp.appendChild(el('div', 'big-close', 'THE WATER IS<br>THE SAME.<br>THE STORY ISN’T.', 'left:557px;top:300px'));
-      folio(sp, k, 'r');
-    }
-    return built[k] = sp;
-  }
-  var measure = document.createElement('canvas').getContext('2d');
-  function fitWord(words) {
-    var size = 225, lines = [words[0], words.slice(1).join(' ')];
-    function wide(s) { measure.font = '400 ' + s + 'px Georgia, serif'; return Math.max.apply(null, lines.map(function (l) { return measure.measureText(l).width + l.length * 9; })); }
-    while (size > 120 && wide(size) > 990) size -= 5;
-    return size;
-  }
+const scrim=$('#scrim');let openD=null;
+function show(d){if(openD&&openD!==d)openD.classList.remove('on');openD=d;d.classList.add('on');d.setAttribute('aria-hidden','false');scrim.classList.add('on');document.body.style.overflow='hidden';d.querySelector('[data-close]').focus()}
+function hide(){if(!openD)return;openD.classList.remove('on');openD.setAttribute('aria-hidden','true');openD=null;scrim.classList.remove('on');document.body.style.overflow=''}
+scrim.addEventListener('click',hide);document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',hide));
 
-  // ---------- Flip engine ----------
-  var book = document.getElementById('book');
-  var COVER_X = 525, BACK_X = 261, BACK_LAND = -3;
-  var state = 0, busy = false;
-  var baseL = el('div', 'clip'), baseR = el('div', 'clip');
-  var leaf = el('div', 'leaf'); leaf.hidden = true;
-  var front = el('div', 'face front'), back = el('div', 'face back');
-  front.appendChild(el('div', 'shade')); back.appendChild(el('div', 'shade'));
-  leaf.appendChild(front); leaf.appendChild(back);
-  var hitL = el('div', 'hit'), hitR = el('div', 'hit');
-  var arrowSvg = function (d) { return '<svg width="14" height="26" viewBox="0 0 14 26" fill="none" aria-hidden="true"><path d="' + d + '" stroke="currentColor" stroke-width="1.2"/></svg>'; };
-  var arL = el('button', 'arrow l', arrowSvg('M13 1L1 13L13 25')), arR = el('button', 'arrow r', arrowSvg('M1 1L13 13L1 25'));
-  arL.type = arR.type = 'button'; arL.setAttribute('aria-label', 'Previous page'); arR.setAttribute('aria-label', 'Next page');
-  function arrows(on) { arL.classList.toggle('on', on); arR.classList.toggle('on', on); }
-  hitL.title = 'Previous page'; hitR.title = 'Next page';
-  [baseL, baseR, leaf, hitL, hitR, arL, arR].forEach(function (n) { book.appendChild(n); });
-  arL.addEventListener('click', function () { prev(); }); arR.addEventListener('click', function () { next(); });
+let pq=1;
+function product(k){
+  const x=BY[k];pq=1;
+  const cmp=x.k==='goodenough'?BY.goodmom:BY.goodenough;
+  $('#crumb').innerHTML=`<a href="#top">All water</a><span>/</span><a href="#shop" data-tab="${x.a}">${x.a}</a><span>/</span><span>${esc(x.n)}</span>`;
+  document.title=`${x.n} — All Water LLC`;
+  $('#pbody').innerHTML=`<div class="pd">
+   <div class="pdp">
+    <div class="gal">
+     <div class="thumbs" role="group" aria-label="Views">
+      <button data-v="b" aria-pressed="true" aria-label="Bottle"><img src="${I(k,'cut')}" alt=""></button>
+      <button data-v="l" aria-pressed="false" aria-label="Label"><img src="${I(k,'label')}" alt=""></button>
+     </div>
+     <div class="view" id="view"><img src="${I(k,'cut')}" alt="${esc(x.n)}" style="height:${H(x)}%"></div>
+    </div>
+    <div class="info">
+     <p class="eb">${x.a} water</p>
+     <h1>${esc(x.n)}</h1>
+     <p class="tag">${esc(x.tag)}</p>
+     <p class="pr price">${money(x.p)}</p>
+     <p class="sz">${x.ml} mL · ${x.c}</p>
+     <div class="buy"><div class="qty"><button data-q="-1" aria-label="Fewer">−</button><span id="pq">1</span><button data-q="1" aria-label="More">+</button></div><button class="btn" data-add="${k}" data-useq>Add to cart</button></div>
+     <p class="dl">Delivered every 2 or 4 weeks. Change who you are anytime.</p>
+     <dl class="rows">
+      <div><dt>Made for</dt><dd>${esc(x.who)}</dd></div>
+      <div><dt>You're paying for</dt><dd>${esc(x.pay)}</dd></div>
+      <div><dt>Ingredients</dt><dd>Water</dd></div>
+      <div><dt>Same water as</dt><dd>${esc(cmp.n)}, ${money(cmp.p)}</dd></div>
+     </dl>
+    </div>
+   </div>
+   <div class="sec"><h2>The label</h2>
+   <button class="lblbox" data-zoom="${k}"><img src="${I(k,'label')}" alt="${esc(x.n)} label, flat"></button><p class="small" style="margin:8px 0 0">Click to enlarge.</p></div>
+  </div>`;
+  const more=P.filter(y=>y.k!==k&&y.a===x.a).concat(P.filter(y=>y.a!==x.a)).slice(0,4);
+  $('#pbody').insertAdjacentHTML('beforeend',`<div class="more" style="margin-top:48px"><h2 style="margin-bottom:6px">Customers also bought</h2><p class="small" style="margin:0 0 20px">The same water.</p><div class="grid">${more.map(tileHTML).join('')}</div></div>`);
+  hide();setView(true);window.scrollTo(0,0);
+}
+$('#pbody').addEventListener('click',e=>{const v=e.target.closest('[data-v]');if(v){const k=location.hash.slice(7),x=BY[k],lb=v.dataset.v==='l';document.querySelectorAll('.thumbs button').forEach(b=>b.setAttribute('aria-pressed',b===v));const el=$('#view');el.className='view'+(lb?' lbl':'');if(lb)el.dataset.zoom=k;else delete el.dataset.zoom;el.innerHTML=lb?`<img src="${I(k,'label')}" alt="${esc(x.n)} label">`:`<img src="${I(k,'cut')}" alt="${esc(x.n)}" style="height:${H(x)}%">`;return}
+  const q=e.target.closest('[data-q]');if(q){pq=Math.max(1,Math.min(24,pq+ +q.dataset.q));$('#pq').textContent=pq}});
 
-  // show region [sx, sx+w) of state k's spread at book x, with given height
-  function show(container, k, sx, x, w, h, shadow) {
-    while (container.childNodes.length && !container.lastChild.classList.contains('shade')) container.removeChild(container.lastChild);
-    Array.prototype.slice.call(container.querySelectorAll(':scope > .sp')).forEach(function (n) { n.remove(); });
-    var sp = build(k).cloneNode(true);
-    sp.style.left = (-sx) + 'px';
-    container.insertBefore(sp, container.firstChild);
-    container.style.left = x + 'px'; container.style.width = w + 'px'; container.style.height = h + 'px';
-    container.hidden = false;
-    container.classList.toggle('shadow', !!shadow);
-  }
-  function hide(c) { c.hidden = true; }
-  function setHit(h, x, w) { if (x == null) { h.hidden = true; return; } h.hidden = false; h.style.left = x + 'px'; h.style.width = w + 'px'; }
+const zoom=$('#zoom');zoom.addEventListener('click',()=>zoom.classList.remove('on'));
 
-  function rest(s) {
-    book.style.transition = 'none'; book.style.transform = 'none'; void book.offsetWidth; book.style.transition = '';
-    leaf.hidden = true;
-    arrows(s >= 1 && s <= N); document.body.classList.toggle('closed', s === 0); document.body.classList.toggle('atend', s === LAST);
-    if (s === 0) { hide(baseL); show(baseR, 0, 0, COVER_X, 528, 744, true); setHit(hitL); setHit(hitR, COVER_X, 528); }
-    else if (s === LAST) { hide(baseL); show(baseR, LAST, 0, BACK_X, 528, 744, true); setHit(hitL, BACK_X, 528); setHit(hitR); }
-    else { hide(baseL); show(baseR, s, 0, 0, 1050, 744, true); setHit(hitL, 0, 525); setHit(hitR, 525, 525); }
-  }
-  function setupTurn(a) {
-    var b = a + 1;
-    if (a >= 1) show(baseL, a, 0, 0, 525, 744, true); else hide(baseL);
-    if (b <= N) show(baseR, b, 525, 525, 525, 744, true); else hide(baseR);
-    if (a === 0) show(front, 0, 0, 0, 528, 744); else show(front, a, 529, 4, 521, 744);
-    if (b === LAST) show(back, LAST, 0, 0, 528, 744); else show(back, b, 0, 4, 521, 744);
-    leaf.style.width = '528px';
-    leaf.hidden = false; setHit(hitL); setHit(hitR);
-  }
-  function ease(t) { return t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }
-  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  function animate(from, to, done) {
-    var dur = reduce ? 1 : 950, t0 = null, fs = front.querySelector('.shade'), bs = back.querySelector('.shade');
-    function f(ts) {
-      if (t0 === null) t0 = ts;
-      var t = Math.min(1, (ts - t0) / dur), deg = from + (to - from) * ease(t), lift = Math.sin(Math.abs(deg) * Math.PI / 180);
-      leaf.style.transform = 'rotateY(' + deg + 'deg) translateZ(1px)';
-      fs.style.opacity = Math.abs(deg) < 90 ? lift.toFixed(3) : 0;
-      bs.style.opacity = Math.abs(deg) >= 90 ? lift.toFixed(3) : 0;
-      if (t < 1) requestAnimationFrame(f); else done();
-    }
-    requestAnimationFrame(f);
-  }
-  function slideTo(fromX, toX, done) {
-    show(baseR, LAST, 0, fromX, 528, 744, true);
-    book.style.transition = 'none'; book.style.transform = 'none'; void book.offsetWidth;
-    book.style.transition = ''; book.style.transform = 'translateX(' + (toX - fromX) + 'px)';
-    setTimeout(done, reduce ? 0 : 620);
-  }
-  function next() {
-    if (busy || state >= LAST) return; busy = true;
-    var a = state; if (a + 1 === LAST) arrows(false); document.body.classList.remove('closed'); setupTurn(a);
-    animate(0, -180, function () {
-      leaf.hidden = true; state = a + 1;
-      if (state === LAST) { hide(baseL); slideTo(BACK_LAND, BACK_X, function () { rest(state); busy = false; }); }
-      else { rest(state); busy = false; }
-    });
-  }
-  function prev() {
-    if (busy || state <= 0) return; busy = true;
-    var a = state - 1; if (a === 0) arrows(false); document.body.classList.remove('atend');
-    function turn() { setupTurn(a); leaf.style.transform = 'rotateY(-180deg)'; animate(-180, 0, function () { state = a; rest(state); busy = false; }); }
-    if (state === LAST) slideTo(BACK_X, BACK_LAND, function () { hide(baseR); book.style.transition = 'none'; book.style.transform = 'none'; turn(); });
-    else turn();
-  }
-  function goTo(s) { state = s; rest(s); }
-  // click: open an image if one is under the pointer, otherwise turn the page
-  function zoomTarget(e, h) {
-    h.style.pointerEvents = 'none';
-    var list = document.elementsFromPoint(e.clientX, e.clientY);
-    h.style.pointerEvents = '';
-    for (var i = 0; i < list.length; i++) { if (list[i].classList && list[i].classList.contains('zoomable')) return list[i]; if (list[i] === book) break; }
-    return null;
-  }
-  function edge(e, h) { var r = h.getBoundingClientRect(), m = r.width * 0.09; return h === hitR ? e.clientX > r.right - m : e.clientX < r.left + m; }
-  [[hitR, next], [hitL, prev]].forEach(function (pair) {
-    var h = pair[0];
-    h.addEventListener('click', function (e) { var t = !edge(e, h) && zoomTarget(e, h); if (t) openLB(t.getAttribute('src')); else pair[1](); });
-    h.addEventListener('mousemove', function (e) { h.classList.toggle('zoom', !edge(e, h) && !!zoomTarget(e, h)); });
-  });
-  var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg');
-  var Z = { s: 1, x: 0, y: 0, w: 0, h: 0 };
-  function apply() { lbImg.style.transform = 'translate(' + Z.x + 'px,' + Z.y + 'px) scale(' + Z.s + ')'; }
-  function reset() {
-    lbImg.style.transform = 'none';
-    Z.w = lbImg.offsetWidth; Z.h = lbImg.offsetHeight; Z.s = 1;
-    Z.x = -Z.w / 2; Z.y = -Z.h / 2; apply();
-  }
-  function zoomAt(f, cx, cy) {               // cx, cy relative to the viewport centre
-    var ns = Math.min(8, Math.max(1, Z.s * f)); f = ns / Z.s;
-    Z.x = cx - (cx - Z.x) * f; Z.y = cy - (cy - Z.y) * f; Z.s = ns;
-    if (ns === 1) { Z.x = -Z.w / 2; Z.y = -Z.h / 2; }
-    apply();
-  }
-  function centre(e) { return [e.clientX - window.innerWidth / 2, e.clientY - window.innerHeight / 2]; }
-  function openLB(src) {
-    lbImg.onload = function () { reset(); };
-    lbImg.src = src; lb.hidden = false; requestAnimationFrame(function () { lb.classList.add('on'); if (lbImg.complete) reset(); });
-  }
-  function closeLB() { lb.classList.remove('on'); setTimeout(function () { lb.hidden = true; }, reduce ? 0 : 250); }
-  lb.addEventListener('wheel', function (e) {
-    e.preventDefault();
-    var c = centre(e), k = e.ctrlKey ? 0.012 : 0.0015, dy = Math.max(-60, Math.min(60, e.deltaY));
-    zoomAt(Math.exp(-dy * k), c[0], c[1]);
-  }, { passive: false });
-  // Safari trackpad pinch
-  var g0 = 1;
-  lb.addEventListener('gesturestart', function (e) { e.preventDefault(); g0 = 1; });
-  lb.addEventListener('gesturechange', function (e) { e.preventDefault(); var c = centre(e); zoomAt(e.scale / g0, c[0], c[1]); g0 = e.scale; });
-  // drag to move, two fingers to pinch
-  var pts = {}, moved = false, last = null, pinch = 0;
-  lb.addEventListener('pointerdown', function (e) {
-    pts[e.pointerId] = [e.clientX, e.clientY]; moved = false; last = [e.clientX, e.clientY];
-    var ids = Object.keys(pts); if (ids.length === 2) { var a = pts[ids[0]], b = pts[ids[1]]; pinch = Math.hypot(a[0] - b[0], a[1] - b[1]); }
-    if (e.target === lbImg) lbImg.classList.add('drag');
-  });
-  lb.addEventListener('pointermove', function (e) {
-    if (!pts[e.pointerId]) return;
-    pts[e.pointerId] = [e.clientX, e.clientY];
-    var ids = Object.keys(pts);
-    if (ids.length === 2) {
-      var a = pts[ids[0]], b = pts[ids[1]], d = Math.hypot(a[0] - b[0], a[1] - b[1]);
-      if (pinch) zoomAt(d / pinch, (a[0] + b[0]) / 2 - window.innerWidth / 2, (a[1] + b[1]) / 2 - window.innerHeight / 2);
-      pinch = d; moved = true; return;
-    }
-    var dx = e.clientX - last[0], dy = e.clientY - last[1];
-    if (Math.abs(dx) + Math.abs(dy) > 3) moved = true;
-    if (Z.s > 1) { Z.x += dx; Z.y += dy; apply(); }
-    last = [e.clientX, e.clientY];
-  });
-  function up(e) { delete pts[e.pointerId]; pinch = 0; lbImg.classList.remove('drag'); }
-  lb.addEventListener('pointerup', up); lb.addEventListener('pointercancel', up);
-  lb.addEventListener('click', function (e) { if (moved) return; if (e.target !== lbImg) closeLB(); });
-  window.addEventListener('resize', function () { if (!lb.hidden) reset(); });
-  document.getElementById('lbClose').addEventListener('click', closeLB);
-  document.getElementById('startBtn').addEventListener('click', function () { if (!busy) goTo(0); });
-  document.getElementById('endBtn').addEventListener('click', function () { if (!busy) goTo(LAST); });
-  document.addEventListener('keydown', function (e) {
-    if (!lb.hidden) { if (e.key === 'Escape') closeLB(); return; }
-    if (!gallery.hidden) { if (e.key === 'Escape') closeGallery(); return; }
-    if (e.key === 'ArrowRight') next(); if (e.key === 'ArrowLeft') prev();
-  });
+let cart={},freq='2';
+try{cart=JSON.parse(localStorage.getItem('aw-cart')||'{}')||{}}catch(e){cart={}}
+for(const k in cart)if(!BY[k])delete cart[k];
+const save=()=>{try{localStorage.setItem('aw-cart',JSON.stringify(cart))}catch(e){}};
+function renderCart(){
+  const items=Object.entries(cart),n=items.reduce((s,[,q])=>s+q,0);$('#count').textContent=n;
+  if(!n){$('#cbody').innerHTML='<p class="empty">Your cart is empty.</p>';return}
+  let tot=0;const rows=items.map(([k,q])=>{const x=BY[k];tot+=x.p*q;return`<div class="ci"><img src="${I(k,'cut')}" alt=""><div><h4>${esc(x.n)}</h4><div class="qty" style="width:max-content"><button data-cq="${k}" data-d="-1" aria-label="Fewer">−</button><span>${q}</span><button data-cq="${k}" data-d="1" aria-label="More">+</button></div></div><span class="price">${money(x.p*q)}</span></div>`}).join('');
+  const ship=tot>=40?0:5.99;
+  $('#cbody').innerHTML=rows+`<div class="sum"><b>Delivery frequency</b><div class="freq">${[['2','Every 2 weeks'],['4','Every 4 weeks'],['1','One-time delivery']].map(([v,t])=>`<label><input type="radio" name="freq" value="${v}" ${freq===v?'checked':''}> ${t}</label>`).join('')}</div>
+   <div class="r"><span>Subtotal</span><span class="price">${money(tot)}</span></div>
+   <div class="r"><span>Delivery</span><span>${ship?money(ship):'Free'}</span></div>
+   <div class="r tot"><span>Total</span><span class="price">${money(tot+ship)}</span></div>
+   <button class="pill" id="checkout" style="max-width:none;margin-top:8px">Check out</button><span class="small">Nothing is charged. This is a design project.</span></div>`;
+}
+let tt;function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>el.classList.remove('on'),2200)}
+$('#cbody').addEventListener('change',e=>{if(e.target.name==='freq')freq=e.target.value});
+$('#cbody').addEventListener('click',e=>{const b=e.target.closest('[data-cq]');if(b){const k=b.dataset.cq;cart[k]+= +b.dataset.d;if(cart[k]<=0)delete cart[k];save();renderCart()}
+ if(e.target.id==='checkout'){const ks=Object.keys(cart),ml=ks.reduce((s,k)=>s+BY[k].ml*cart[k],0);
+  $('#dtext').textContent=`You ordered ${(ml/1000).toFixed(2)} liters of water in ${ks.length===1?'one personality':ks.length+' personalities'}. ${freq==='1'?'One delivery.':'We’ll bring the same water every '+freq+' weeks.'}`;
+  cart={};save();renderCart();hide();$('#done').classList.add('on')}});
+$('#openCart').addEventListener('click',()=>{renderCart();show($('#cdrawer'))});
 
-  // ---------- Fit to screen ----------
-  var zoomer = document.getElementById('zoomer');
-  function fit() {
-    var st = document.getElementById('stage');
-    var u = Math.min(st.clientWidth / 1170, (st.clientHeight - 24) / 784, 1.35);
-    zoomer.style.zoom = Math.max(u, 0.2);
-  }
-  window.addEventListener('resize', fit); fit(); rest(0);
+$('#qopts').innerHTML=[['smart','Smart'],['tough','Tough'],['proper','Someone with taste'],['goodmom','A good mom'],['elite','An athlete'],['woke','Someone who cares, visibly'],['better','Better than everyone'],['goodenough','I just want water']].map(([k,t])=>`<button data-pick="${k}">${t}</button>`).join('');
+$('#qopts').addEventListener('click',e=>{const b=e.target.closest('[data-pick]');if(b){$('#quiz').classList.remove('on');location.hash='water-'+b.dataset.pick}});
 
-  // preload images
-  ['img/cover.webp', 'img/back.webp'].concat(SPREADS.filter(function (s) { return s.src; }).map(function (s) { return s.src; })).forEach(function (s) { new Image().src = s + '?v=' + VER; });
-
-  // ---------- Gallery ----------
-  var gallery = document.getElementById('gallery'), grid = document.getElementById('grid');
-  var TH = 190;
-  function thumb(k, label, single) {
-    var b = el('button', 'thumb'); b.type = 'button';
-    var w = single ? 528 : 1050, z = TH / 744;
-    var box = el('div', 'tb', null, 'width:' + Math.round(w * z) + 'px;height:' + TH + 'px');
-    var sp = build(k).cloneNode(true); sp.style.zoom = z;
-    box.appendChild(sp); b.appendChild(box); b.appendChild(el('span', null, label));
-    b.addEventListener('click', function () { closeGallery(); goTo(k); });
-    grid.appendChild(b);
-  }
-  var galleryBuilt = false;
-  function openGallery() {
-    if (!galleryBuilt) {
-      thumb(0, 'Front cover', true);
-      SPREADS.forEach(function (s, i) { thumb(i + 1, s.kind === 'product' ? '№' + pad2(P[s.key].num) + ' ' + s.name : s.name, false); });
-      thumb(LAST, 'Back cover', true);
-      galleryBuilt = true;
-    }
-    gallery.hidden = false;
-  }
-  function closeGallery() { gallery.hidden = true; }
-  document.getElementById('closeGallery').addEventListener('click', closeGallery);
-})();
+document.addEventListener('click',e=>{
+  const t=e.target;
+  if(t.closest('[data-quiz]')){e.preventDefault();$('#quiz').classList.add('on');return}
+  if(t.closest('[data-mclose]')){t.closest('.modal').classList.remove('on');return}
+  const tb=t.closest('[data-tab]');if(tb){tab=tb.dataset.tab;grid();if(tb.tagName==='A'){e.preventDefault();if(location.hash!=='#shop')location.hash='shop';else{setView(false);$('#shop').scrollIntoView()}}return}
+  const z=t.closest('[data-zoom]');if(z){$('#zimg').src=I(z.dataset.zoom,'label');zoom.classList.add('on');zoom.scrollTo(0,0);return}
+  const a=t.closest('[data-add]');if(a){const k=a.dataset.add,n=a.hasAttribute('data-useq')?pq:1;cart[k]=(cart[k]||0)+n;save();renderCart();toast(`Added ${BY[k].n} to cart.`);return}
+  const o=t.closest('[data-open]');if(o){e.preventDefault();location.hash='water-'+o.dataset.open}
+});
+document.addEventListener('keydown',e=>{if(e.key!=='Escape')return;if(zoom.classList.contains('on'))return zoom.classList.remove('on');const m=document.querySelector('.modal.on');if(m)return m.classList.remove('on');hide()});
+function setView(onPage){document.querySelectorAll('body > section').forEach(sec=>{sec.hidden=onPage?sec.id!=='page':sec.id==='page'});if(!onPage)document.title='All Water LLC — Water Delivery'}
+function route(){const h=location.hash.slice(1);
+  if(h.startsWith('water-')&&BY[h.slice(6)]){product(h.slice(6));return}
+  const wasPage=!$('#page').hidden;setView(false);
+  if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}else if(wasPage)window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+renderCart();
+}
 </script>
+</body>
+</html>
