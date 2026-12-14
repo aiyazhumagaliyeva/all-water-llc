@@ -59,7 +59,7 @@ header.scrolled{border-bottom:1px solid var(--line)}
 </div></header>
 
 <style>
-.hero{padding-top:clamp(20px,2.4vw,36px)!important;padding-bottom:clamp(8px,1vw,16px)!important}
+.hero{padding-top:28px!important;padding-bottom:12px!important}
 .hero h1{font-size:clamp(30px,3.3vw,50px);line-height:1.1;letter-spacing:-.02em;max-width:13.5em}
 .hero .sub{font-size:16px;line-height:1.4;max-width:29em;margin:clamp(16px,1.6vw,24px) 0 0;color:#333}
 .mq{overflow:hidden;position:relative}
@@ -67,10 +67,10 @@ header.scrolled{border-bottom:1px solid var(--line)}
 .mq:hover .track,.mq:focus-within .track{animation-play-state:paused}
 @keyframes mq{to{transform:translateX(-50%)}}
 .hero{display:flex;flex-direction:column}
-.hero .wrap{width:100%;margin-top:0;margin-bottom:clamp(8px,1.5vh,16px)}
-.bottles{padding-top:16px}
-.bottles .track{align-items:flex-end;gap:14px;padding-left:14px;height:clamp(200px,calc(100vh - 360px),560px);height:clamp(200px,calc(100svh - 360px),560px)}
-@media(max-width:700px){.bottles .track{height:clamp(170px,52vw,260px)}}
+.hero .wrap{width:100%;margin-top:0;margin-bottom:16px}
+.bottles{padding-top:12px;margin-inline:calc(-1 * max(2.6vw,16px))}
+.bottles .track{align-items:flex-end;gap:14px;padding-left:14px;height:clamp(180px,calc(100vh - 390px),460px);height:clamp(180px,calc(100svh - 390px),460px)}
+@media(max-width:700px){.bottles .track{height:clamp(150px,46vw,230px)}}
 .bottles button{background:none;border:0;padding:0;height:100%;display:flex;align-items:flex-end;flex:none}
 .bottles img{display:block;transition:transform .25s}
 .bottles button:hover img{transform:translateY(-10px)}
