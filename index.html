@@ -63,9 +63,7 @@ header.scrolled{border-bottom:1px solid var(--line)}
 .hero h1{font-size:clamp(30px,3.3vw,50px);line-height:1.1;letter-spacing:-.02em;max-width:13.5em}
 .hero .sub{font-size:16px;line-height:1.4;max-width:29em;margin:clamp(16px,1.6vw,24px) 0 0;color:#333}
 .mq{overflow:hidden;position:relative}
-.mq .track{display:flex;width:max-content;animation:mq var(--dur,80s) linear infinite}
-.mq:hover .track,.mq:focus-within .track{animation-play-state:paused}
-@keyframes mq{to{transform:translateX(-50%)}}
+.mq .track{display:flex;width:max-content;will-change:transform;transform:translate3d(0,0,0)}
 .hero{display:flex;flex-direction:column}
 .hero .wrap{width:100%;margin-top:0;margin-bottom:16px}
 .bottles{padding-top:12px;margin-inline:calc(-1 * max(2.6vw,16px))}
@@ -362,8 +360,20 @@ const CATS=[['Family','For families','Small bottles, big feelings.','var(--sky2)
 $('#cats').innerHTML=CATS.map(([k,t,d,c,ks])=>`<a class="cat" href="#shop" data-tab="${k}"><div class="pic" style="background:${c}">${ks.map(([y,l,tp,w,rot])=>`<img src="${I(y,'cut')}" alt="" style="left:${l}%;top:${tp}%;width:${w}%;transform:rotate(${rot}deg)">`).join('')}</div><b>${t}</b><span>${d}</span></a>`).join('');
 const CR=[['Water inside',[1,1,1]],['Tells people who you are',[1,0,1]],['Priced by your personality',[1,0,1]],['Admits it',[1,1,0]]];
 $('#ctable').innerHTML=`<thead><tr><th></th><th><img src="${I('designed','cut')}" alt="">All Water LLC</th><th><svg class="ic" viewBox="0 0 64 70" fill="none" stroke="#111" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10h14M27 10v6"/><path d="M14 18h26v8H14z"/><path d="M40 21h8a6 6 0 0 1 6 6v6h-6v-4h-8"/><path d="M51 40c-2 3-3 5-3 6.5a3 3 0 0 0 6 0c0-1.5-1-3.5-3-6.5z" fill="#111" stroke="none"/><path d="M51 52v4M51 61v3" stroke-dasharray="1 0"/><path d="M6 60h52"/></svg>Tap water</th><th><svg class="ic" viewBox="0 0 40 70" fill="none" stroke="#111" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M16 4h8v6h-8z"/><path d="M16 10c0 4-7 6-7 13v40a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3V23c0-7-7-9-7-13"/><path d="M9 32h22M9 50h22"/></svg>Other water</th></tr></thead><tbody>`+CR.map(([t,v])=>`<tr><td>${t}</td>${v.map(o=>`<td>${o?'<span class="ok" aria-label="Yes">✓</span>':'<span class="no" aria-label="No">✕</span>'}</td>`).join('')}</tr>`).join('')+'</tbody>';
-function speed(){const v=30;document.querySelectorAll('.mq .track').forEach(t=>{const w=t.scrollWidth/2;if(w)t.style.setProperty('--dur',(w/v).toFixed(1)+'s')})}
-addEventListener('load',speed);addEventListener('resize',speed);speed();
+// Marquee: moved by script so hover freezes it exactly where it was caught (no CSS restart or jump).
+const reduceMo=matchMedia('(prefers-reduced-motion: reduce)');
+function marquee(box,v){
+  const t=box.querySelector('.track');let x=0,half=0,held=false,last=performance.now();
+  const measure=()=>{half=t.scrollWidth/2;if(half&&-x>=half)x%=half};
+  measure();new ResizeObserver(measure).observe(t);
+  box.addEventListener('pointerenter',e=>{if(e.pointerType!=='touch')held=true});
+  box.addEventListener('pointerleave',()=>{held=false});
+  box.addEventListener('focusin',()=>{held=true});box.addEventListener('focusout',()=>{held=false});
+  (function tick(now){const dt=Math.min(now-last,50)/1000;last=now;
+    if(!held&&half&&!reduceMo.matches){x-=v*dt;if(-x>=half)x+=half;t.style.transform='translate3d('+x.toFixed(2)+'px,0,0)'}
+    requestAnimationFrame(tick)})(last);
+}
+document.querySelectorAll('.mq').forEach(m=>marquee(m,30));
 $('#nl').addEventListener('submit',e=>{e.preventDefault();e.target.reset();toast('Subscribed. Expect the same water, more often.')});
 addEventListener('scroll',()=>$('#hdr').classList.toggle('scrolled',scrollY>10),{passive:true});
 
